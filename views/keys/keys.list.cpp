@@ -15,8 +15,11 @@ constexpr Whole REST = 1;
 Whole top = 0;
 
 auto lines() -> Vector<Vector<Row>> {
-  return HEARING::GET::listed() | std::views::chunk_by(PIXELS::KEYS::alike) |
-         std::ranges::to<Vector<Vector<Row>>>();
+  Vector<Vector<Row>> acts;
+  for (const auto &rows :
+       HEARING::GET::listed() | std::views::chunk_by(PIXELS::KEYS::alike))
+    acts.emplace_back(rows.begin(), rows.end());
+  return acts;
 }
 
 auto room(GUI::Handle page) -> Whole {
