@@ -1,0 +1,9 @@
+style=styles.gui
+
+panel question.plate style=sheet x=0 y=0 w=320 h=92
+  label question.text style=ink size=14 x=16 y=16 w=288 h=16 wrap=30
+  button question.first style=place size=14 x=0 y=48 w=72 h=28
+  button question.second style=place size=14 x=0 y=48 w=72 h=28
+  button question.third style=place size=14 x=0 y=48 w=72 h=28
+panel tip style=clear visible=false z=19 anchor=northwest x=0 y=0 w=280 h=24
+  label tip.label style=clear size=14 x=8 y=4 w=264 h=16 wrap=60

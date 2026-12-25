@@ -1,0 +1,578 @@
+door.file.hint tooltip Open the File menu
+door.picture.hint tooltip Open the Picture menu
+door.export.hint tooltip Export the picture
+door.settings.hint tooltip Open the settings ({})
+door.settings.key row Program Settings
+door.undo.hint tooltip Undo the last edit ({})
+door.undo.key row Program Undo
+door.redo.hint tooltip Redo the last undone edit ({})
+door.redo.key row Program Redo
+tools.dock.hint tooltip Dock the toolbar at the right edge or let it float
+tools.handle.hint tooltip Drag to move the toolbar
+column.bar.hint tooltip Share the column between the layers and the palette
+view.canvas name Canvas
+canvas.place notice {}, {}
+canvas.size notice {} x {}
+canvas.zoom notice {}x
+canvas.shrunk notice 1/{}x
+view.preview name Preview
+view.preview.tooltip tooltip Show the picture at its actual size ({})
+preview.1 name 1x
+preview.2 name 2x
+preview.3 name 3x
+preview.4 name 4x
+preview.best name Fit
+preview.1.hint tooltip Show each pixel at this size
+preview.2.hint tooltip Show each pixel at this size
+preview.3.hint tooltip Show each pixel at this size
+preview.4.hint tooltip Show each pixel at this size
+preview.best.hint tooltip Show the picture as large as fits
+foot.clear notice Transparent
+settings.title name Settings
+settings.theme.tab name Theme
+settings.follow name Follow launcher
+settings.follow.hint tooltip Use the theme of the launcher
+settings.own name Set here
+settings.own.hint tooltip Set the theme for this program alone
+settings.light name Light
+settings.dark name Dark
+settings.canvas.tab name Canvas
+settings.wheel.name name Wheel zooms
+settings.wheel.hint tooltip Zoom with the wheel and scroll with Ctrl and the wheel
+settings.outline.name name Selection outline moves
+settings.outline.hint tooltip Let the outline of a selection move
+settings.shortcuts.tab name Shortcuts
+settings.reset name Reset
+settings.reset.hint tooltip Reset the settings on every page to their defaults
+settings.reset.question question Reset all settings?
+settings.reset.first name Reset
+settings.reset.cancel name Cancel
+keys.plain.name name Single-key shortcuts
+keys.plain.hint tooltip Let letters, digits and signs act without Ctrl
+keys.draw row Draw
+keys.draw.pencil row Pencil
+keys.draw.brush row Brush
+keys.draw.eraser row Eraser
+keys.draw.fill row Fill
+keys.draw.gradient row Gradient
+keys.draw.line row Line
+keys.draw.rectangle row Rectangle
+keys.draw.ellipse row Ellipse
+keys.draw.larger row Larger
+keys.draw.smaller row Smaller
+keys.draw.straight.square.or.every.match row Straight, square or everywhere
+keys.draw.from.centre row From centre
+keys.draw.pick.a.colour row Pick colour
+keys.draw.move.the.shape row Move shape
+keys.select row Select
+keys.select.marquee row Marquee
+keys.select.elliptical.marquee row Elliptical marquee
+keys.select.lasso row Lasso
+keys.select.magic.wand row Magic wand
+keys.select.move row Move
+keys.select.all row All
+keys.select.none row None
+keys.select.invert row Invert
+keys.select.cut row Cut
+keys.select.copy row Copy
+keys.select.copy.visible row Copy merged
+keys.select.paste row Paste
+keys.select.delete row Delete
+keys.select.flip.across row Flip horizontally
+keys.select.flip.down row Flip vertically
+keys.select.nudge row Nudge
+keys.select.nudge.by.a.cell row Nudge one cell
+keys.select.place row Place
+keys.select.add row Add
+keys.select.subtract row Subtract
+keys.select.intersect row Intersect
+keys.select.move.a.copy row Move copy
+keys.layers row Layers
+keys.layers.new.layer row New layer
+keys.layers.duplicate row Duplicate
+keys.layers.merge.down row Merge down
+keys.layers.paste.as.a.layer row Paste as new layer
+keys.layers.show.or.hide row Show or hide
+keys.layers.rename row Rename
+keys.layers.layer.above row Layer above
+keys.layers.layer.below row Layer below
+keys.layers.move.up row Move up
+keys.layers.move.down row Move down
+keys.layers.show.one.alone row Show alone
+keys.palette row Palette
+keys.palette.pick row Eyedropper
+keys.palette.swap.colours row Swap colours
+keys.palette.black.and.white row Black and white
+keys.palette.swatch.before row Previous swatch
+keys.palette.swatch.after row Next swatch
+keys.canvas row Canvas
+keys.canvas.canvas.size row Canvas size
+keys.canvas.zoom.in row Zoom in
+keys.canvas.zoom.out row Zoom out
+keys.canvas.fit row Fit
+keys.canvas.100 row 1x
+keys.canvas.200 row 2x
+keys.canvas.400 row 4x
+keys.canvas.800 row 8x
+keys.canvas.1600 row 16x
+keys.canvas.3200 row 32x
+keys.canvas.cell.grid row Grid
+keys.canvas.pixel.grid row Pixel grid
+keys.canvas.hand row Hand
+keys.canvas.scroll.across row Scroll sideways
+keys.canvas.zoom row Zoom
+keys.views row Views
+keys.views.second.view row Second view
+keys.views.full.view row Full view
+keys.views.other.view row Other view
+keys.views.divider row Divider
+keys.views.canvas row Canvas
+keys.views.preview row Preview
+keys.views.preview.below row Preview below
+keys.views.1x row 1x
+keys.views.2x row 2x
+keys.views.3x row 3x
+keys.views.4x row 4x
+keys.views.larger row Larger
+keys.views.smaller row Smaller
+keys.views.best row Fit
+keys.file row File
+keys.file.new row New
+keys.file.open row Open
+keys.file.save row Save
+keys.file.save.as row Save as
+keys.file.export row Export
+keys.file.close row Close
+keys.file.quit row Quit
+keys.program row Program
+keys.program.undo row Undo
+keys.program.redo row Redo
+keys.program.settings row Settings
+keys.program.shortcuts row Shortcuts
+keys.program.full.screen row Full screen
+keys.sign.comma row Comma
+keys.sign.full.stop row Full stop
+keys.sign.apostrophe row Apostrophe
+keys.sign.quote row Quote
+grid.cells row Grid
+grid.pixels row Pixel grid
+grid.width.name name Width
+grid.height.name name Height
+grid.left.name name Left
+grid.top.name name Top
+grid.shown.name name Show
+grid.width.hint tooltip Set the width of a cell in pixels
+grid.height.hint tooltip Set the height of a cell in pixels
+grid.left.hint tooltip Offset the grid from the left edge of the picture
+grid.top.hint tooltip Offset the grid from the top edge of the picture
+grid.shown.hint tooltip Show or hide the grid ({})
+grid.shown.key row Canvas Cell grid
+new.row row New
+new.title name New picture
+new.width.name name Width
+new.height.name name Height
+new.16 name 16
+new.32 name 32
+new.64 name 64
+new.128 name 128
+new.256 name 256
+new.ground.name name Filled
+new.ground.hint tooltip Fill the picture with the foreground colour
+new.create name Create
+new.create.hint tooltip Create the picture in a new tab
+file.open row Open
+file.recent row Open recent
+file.clear row Clear recent files
+file.save row Save
+file.save.as row Save as
+file.export row Export
+file.close row Close
+file.quit row Quit
+file.over question Replace {}?
+file.changed question {} changed on disk
+file.replace name Replace
+tab.unsaved name • {}
+leaving.save question Save {}?
+leaving.first name Save
+leaving.second name Don't save
+export.title name Export
+export.folder.hint tooltip Choose the folder
+export.name.name name Name
+export.scale.name name Scale
+export.scale.hint tooltip Enlarge each pixel to a square this many pixels wide
+export.scale.bar.hint tooltip Enlarge each pixel to a square this many pixels wide
+export.write name Export
+recover.files row Recover files
+recover.title name Recover files
+recover.facts notice {} x {}, {} edits
+recover.fact notice {} x {}, {} edit
+recover.size notice {} x {}
+recover.unsaved notice After crash
+recover.saved notice Before save
+recover.closed notice Closed unsaved
+recover.discarded notice Discarded
+recover.none notice Nothing to recover
+recover.take name Recover
+recover.drop name Discard
+recover.drop.hint tooltip Keep these in Recover files for seven days
+recover.open name Open
+sized.size row Canvas size
+sized.crop row Crop
+sized.trim row Trim
+sized.width.name name Width
+sized.height.name name Height
+sized.left.name name Left
+sized.top.name name Top
+sized.place.0.hint tooltip Anchor the picture here when the size changes
+sized.place.1.hint tooltip Anchor the picture here when the size changes
+sized.place.2.hint tooltip Anchor the picture here when the size changes
+sized.place.3.hint tooltip Anchor the picture here when the size changes
+sized.place.4.hint tooltip Anchor the picture here when the size changes
+sized.place.5.hint tooltip Anchor the picture here when the size changes
+sized.place.6.hint tooltip Anchor the picture here when the size changes
+sized.place.7.hint tooltip Anchor the picture here when the size changes
+sized.place.8.hint tooltip Anchor the picture here when the size changes
+sized.selection name Selection
+sized.selection.hint tooltip Fit the frame to the selection
+sized.content name Content
+sized.content.hint tooltip Fit the frame to what is drawn
+sized.apply name Apply
+sized.apply.hint tooltip Apply the new size to every layer
+picture.untitled name Untitled
+region.split.hint tooltip Open or shut the second view ({})
+region.split.key row Views Second view
+region.more.hint tooltip Show the other pictures
+region.cross.tooltip tooltip Close the picture
+split.bar.hint tooltip Share the height between the two views ({})
+split.bar.key row Views Divider
+view.trial name Test
+view.trial.tooltip tooltip Show the trial view ({})
+tool.pencil.hint tooltip Draw single pixels ({})
+tool.brush.hint tooltip Paint with a wide tip or a pattern ({})
+tool.eraser.hint tooltip Erase pixels ({})
+brush.title name Brush
+brush.size.name name Size
+brush.size.hint tooltip Set the width of the tip ({})
+brush.size.bar.hint tooltip Set the width of the tip ({})
+brush.size.key row Draw Larger
+brush.tip.hint tooltip Choose the shape of the tip
+brush.corner.name name Pixel perfect
+brush.corner.hint tooltip Remove the corner pixels from a line one pixel wide
+brush.round.name name Round
+brush.square.name name Square
+brush.solid.tooltip tooltip Paint without a pattern
+brush.level.name name Density
+brush.level.hint tooltip Set how many pixels of the pattern are painted
+brush.level.bar.hint tooltip Set how many pixels of the pattern are painted
+brush.both.name name Two colours
+brush.both.hint tooltip Paint the background colour in the gaps of the pattern
+tool.fill.hint tooltip Fill an area with the foreground colour ({})
+fill.tolerance.name name Tolerance
+fill.tolerance.hint tooltip Set how far a colour may differ and still be filled
+fill.tolerance.bar.hint tooltip Set how far a colour may differ and still be filled
+fill.region name Contiguous
+fill.every name Everywhere
+fill.every.hint tooltip Fill every pixel of the clicked colour (Shift)
+fill.aimed name One layer
+fill.shown name All layers
+fill.shown.hint tooltip Find the area in all visible layers and fill the current one
+fill.corners.name name Diagonal neighbours
+fill.corners.hint tooltip Treat pixels that touch only at a corner as connected
+tool.gradient.hint tooltip Drag a gradient from foreground to background colour ({})
+gradient.linear name Linear
+gradient.radial name Radial
+gradient.steps.name name Colours
+gradient.steps.hint tooltip Set how many colours the gradient uses
+gradient.steps.bar.hint tooltip Set how many colours the gradient uses
+gradient.region.name name Contiguous
+gradient.region.hint tooltip Keep the gradient inside the clicked area
+tool.line.hint tooltip Draw a straight line ({})
+tool.rectangle.hint tooltip Draw a rectangle ({})
+tool.ellipse.hint tooltip Draw an ellipse ({})
+shape.size.name name Thickness
+shape.size.hint tooltip Set the thickness of the line ({})
+shape.size.bar.hint tooltip Set the thickness of the line ({})
+shape.size.key row Draw Larger
+shape.outline name Outline
+shape.filled name Filled
+shape.even.name name Even steps
+shape.even.hint tooltip Snap the line to angles with even steps (Shift)
+shape.square name Square
+shape.square.tooltip tooltip Keep the width and the height equal (Shift)
+shape.centred.name name From centre
+shape.centred.hint tooltip Draw outward from the starting point (Ctrl)
+tool.marquee.hint tooltip Select a rectangle ({})
+tool.ellipse.marquee.hint tooltip Select an ellipse ({})
+tool.lasso.hint tooltip Select a freehand area ({})
+marquee.square.name name Square
+marquee.centred.name name From centre
+marquee.snapped.name name Snap to grid
+marquee.fixed.name name Fixed size
+marquee.width.hint tooltip Set the width of the selection
+marquee.height.hint tooltip Set the height of the selection
+tool.wand.hint tooltip Select an area of one colour ({})
+wand.tolerance.name name Tolerance
+wand.tolerance.hint tooltip Set how far a colour may differ and still be selected
+wand.tolerance.bar.hint tooltip Set how far a colour may differ and still be selected
+wand.region name Contiguous
+wand.every name Everywhere
+wand.every.hint tooltip Select every pixel of the clicked colour
+wand.aimed name One layer
+wand.shown name All layers
+wand.shown.hint tooltip Find the area in all visible layers
+wand.corners.name name Diagonal neighbours
+wand.corners.hint tooltip Treat pixels that touch only at a corner as connected
+select.new.hint tooltip Replace the selection
+select.add.hint tooltip Add to the selection (Shift)
+select.subtract.hint tooltip Subtract from the selection (Alt)
+select.intersect.hint tooltip Intersect with the selection (Shift+Alt)
+select.all name All
+select.all.hint tooltip Select every pixel ({})
+select.all.key row Select All
+select.none name None
+select.none.hint tooltip Select nothing ({})
+select.none.key row Select None
+select.invert name Invert
+select.invert.hint tooltip Invert the selection ({})
+select.invert.key row Select Invert
+select.reselect name Reselect
+select.reselect.hint tooltip Restore the last selection
+tool.move.hint tooltip Move the selected pixels or the whole layer ({})
+move.outline.name name Move selection only
+move.outline.hint tooltip Move the selection outline and leave the pixels
+move.cover.name name Transparency erases
+move.cover.hint tooltip Let transparent pixels erase what they are moved onto
+turn.left.hint tooltip Rotate a quarter turn left
+turn.right.hint tooltip Rotate a quarter turn right
+turn.across.hint tooltip Flip horizontally ({})
+turn.across.key row Select Flip across
+turn.down.hint tooltip Flip vertically ({})
+turn.down.key row Select Flip down
+turn.scale.name name Scale
+turn.scale.hint tooltip Enlarge the selected pixels or the layer by a whole number
+clip.cut row Cut
+clip.copy row Copy
+clip.visible row Copy merged
+clip.paste row Paste
+clip.delete row Delete
+pattern.0.tooltip tooltip Blend smoothly
+pattern.1.tooltip tooltip Use flat bands
+pattern.2.tooltip tooltip Dither with a 2 x 2 pattern
+pattern.3.tooltip tooltip Dither with a 4 x 4 pattern
+pattern.4.tooltip tooltip Dither with an 8 x 8 pattern
+pattern.5.tooltip tooltip Dither with horizontal lines
+pattern.6.tooltip tooltip Dither with vertical lines
+pattern.7.tooltip tooltip Dither with diagonal lines
+layers.opacity.name name Opacity
+layers.opacity.hint tooltip Set how opaque the layer is
+layers.opacity.bar.hint tooltip Set how opaque the layer is
+layers.blend.name name Blend
+layers.blend.hint tooltip Choose how the layer mixes with the layers below
+layers.add name New
+layers.add.hint tooltip Add an empty layer above ({})
+layers.add.key row Layers New layer
+layers.duplicate name Duplicate
+layers.duplicate.hint tooltip Duplicate the layer or the selected pixels ({})
+layers.duplicate.key row Layers Duplicate
+layers.merge name Merge
+layers.merge.hint tooltip Merge the layer into the one below ({})
+layers.merge.key row Layers Merge down
+layer.eye.hint tooltip Show or hide the layer ({})
+layer.eye.key row Layers Show or hide
+layer.lock.hint tooltip Lock or unlock the layer
+layer.cross.hint tooltip Delete the layer
+layer.rename row Rename
+layer.duplicate row Duplicate
+layer.copy row Copy
+layer.up row Move up
+layer.down row Move down
+layer.top row Move to top
+layer.bottom row Move to bottom
+layer.merge row Merge down
+layer.flatten row Merge visible
+layer.paste row Paste as new layer
+swatches.given name Palette
+swatches.new row New
+swatches.worn row From picture
+swatches.rename row Rename
+swatches.machine row Hardware colours
+swatches.free row Any colour
+swatches.copy row Copy as hex
+swatches.paste row Paste hex
+palette.first.hint tooltip Edit the foreground colour
+palette.second.hint tooltip Edit the background colour
+palette.swap.hint tooltip Swap the foreground and background colours ({})
+palette.swap.key row Palette Swap colours
+palette.name.hint tooltip Choose another palette
+palette.menu.hint tooltip Open the Palette menu
+palette.new name New
+palette.new.hint tooltip Start a palette from the foreground and background colours
+palette.save name Save
+palette.save.hint tooltip Save the changes to this palette
+palette.saveas name Save as
+palette.saveas.hint tooltip Save this palette under another name
+palette.count notice {} colours
+palette.one notice 1 colour
+palette.unsaved notice Not saved
+palette.add.hint tooltip Add the foreground colour to the palette
+palette.edit.hint tooltip Edit the selected swatch
+palette.delete.hint tooltip Delete the selected swatch
+shelf.palettes row Palettes
+shelf.title name Palettes
+shelf.save row Save
+shelf.saveas row Save as
+shelf.delete row Delete
+keep.title name Save palette as
+keep.save name Save
+shelf.group.0 name All
+shelf.group.1 name Yours
+shelf.group.2 name Up to 4
+shelf.group.3 name 5 to 8
+shelf.group.4 name 9 to 16
+shelf.group.5 name 17 to 32
+shelf.group.6 name 33 or more
+shelf.group.7 name Hardware
+shelf.none notice No saved palettes yet
+shelf.import name Import
+shelf.import.hint tooltip Import a palette file into the list and the picture
+shelf.export name Export
+shelf.export.hint tooltip Export the picture's palette to a file
+shelf.replace question Replace {}?
+shelf.replace.first name Replace
+shelf.replace.second name Keep both
+shelf.remove question Delete {}?
+shelf.remove.first name Delete
+shelf.over question Replace the file?
+shelf.over.first name Replace
+shelf.cancel name Cancel
+colour.first name Foreground colour
+colour.second name Background colour
+colour.swatch name Swatch
+colour.name.hint tooltip Name the swatch
+colour.old.hint tooltip Revert to the original colour
+colour.hex.hint tooltip Type a colour as a hex code
+colour.h.name name H
+colour.s.name name S
+colour.v.name name V
+colour.r.name name R
+colour.g.name name G
+colour.b.name name B
+colour.a.name name A
+recolour.on.name name Recolour
+recolour.on.hint tooltip Change every pixel of this colour, on hidden layers too
+recolour.kept notice {}, {} locked
+recolour.none notice None
+tool.pick.hint tooltip Pick a colour from the picture ({})
+pick.shown name All layers
+pick.shown.hint tooltip Pick the colour that all layers show together
+pick.aimed name One layer
+pick.aimed.hint tooltip Pick the colour of the current layer alone
+blend.0 row Normal
+blend.1 row Multiply
+blend.2 row Screen
+blend.3 row Overlay
+blend.4 row Darken
+blend.5 row Lighten
+blend.0.row row Normal
+blend.1.row row Multiply (darkens)
+blend.2.row row Screen (lightens)
+blend.3.row row Overlay (adds contrast)
+blend.4.row row Darken (keeps the darker colour)
+blend.5.row row Lighten (keeps the lighter colour)
+note.absent notice File not found
+note.alien notice No palette found
+note.altered notice Appearance changed
+note.broken notice Disk error
+note.colourless notice No colours found
+note.converting notice Converting
+note.copying notice Copying
+note.damaged notice File damaged
+note.deleting notice Deleting
+note.drawing notice Drawing
+note.exported notice Exported
+note.exporting notice Exporting
+note.filling notice Filling
+note.folder notice Folder not found
+note.full notice Palette full
+note.hidden notice Layer hidden
+note.imageless notice Unsupported file type
+note.kept notice Palette saved
+note.larger notice Larger than the picture
+note.left notice Colours left out: {}
+note.limit notice Layer limit reached
+note.locked notice Layer locked
+note.merging notice Merging
+note.moving notice Moving
+note.newer notice Needs newer version
+note.opening notice Opening
+note.outside notice Outside selection
+note.over notice Over 4096 x 4096
+note.passed notice Lines skipped: {}
+note.pasting notice Pasting
+note.reading notice Reading colours
+note.recovered notice Recovered
+note.recolouring notice Recolouring
+note.resizing notice Resizing
+note.room notice Disk full
+note.same notice Same as {}
+note.saved notice Saved
+note.saving notice Saving
+note.selecting notice Selecting
+note.stands notice Already saved
+note.swatch notice swatch {}
+note.undrawn notice Nothing drawn
+note.unprotected notice Not protected: {}
+note.unread notice File not read
+note.unwritable notice Folder not writable
+disk.full notice disk full
+disk.unwritable notice folder not writable
+disk.broken notice disk error
+trial.title name Trial
+trial.cancel name Cancel
+trial.apply name Apply
+trial.question question Apply the trial to every row of the list, or to the first row alone?
+trial.all name All
+trial.one name First
+trial.none name None
+trial.back row Undo
+trial.forth row Redo
+trial.idle row Idle
+trial.kept row Ticked
+convert.import row Import image
+convert.reduce row Reduce
+convert.made notice {} x {}, {} colours
+convert.plain notice {} x {}, 1 colour
+convert.image name Image
+convert.image.hint tooltip Choose another image
+convert.width.name name Width
+convert.height.name name Height
+convert.lock.hint tooltip Keep the ratio of width to height
+convert.average name Average
+convert.average.hint tooltip Average the colours under each new pixel
+convert.detail name Detail
+convert.detail.hint tooltip Keep thin lines and small details
+convert.nearest name Nearest
+convert.nearest.hint tooltip Take one pixel for each new one
+convert.soft.name name Soft edges
+convert.soft.hint tooltip Keep partly transparent pixels at the edges
+convert.count name Limit
+convert.count.hint tooltip Limit the colours to the best ones for the image
+convert.chosen name Palette
+convert.chosen.hint tooltip Use the colours of a palette
+convert.all name All
+convert.all.hint tooltip Keep every colour
+convert.colours.name name Colours
+convert.colours.hint tooltip Set the most colours the result may have
+convert.colours.bar.hint tooltip Set the most colours the result may have
+convert.none.tooltip tooltip Use the nearest colour without dither
+convert.diffusion name Diffusion
+convert.diffusion.hint tooltip Dither without a repeating pattern
+convert.strength.name name Strength
+convert.strength.hint tooltip Set how strong the dither is
+convert.strength.bar.hint tooltip Set how strong the dither is
+convert.create name Create
+convert.create.hint tooltip Open the result in a new tab
+convert.reading notice Reading
+convert.converting notice Converting
+convert.unreadable notice Unsupported file type
+convert.large notice Image too large

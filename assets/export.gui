@@ -1,0 +1,17 @@
+style=styles.gui
+
+panel export.window style=clear x=0 y=0 w=256 h=214
+  button export.folder style=place size=13 x=8 y=36 w=240 h=24
+  label export.folder.hint visible=false
+  label export.name.name style=muted size=13 x=8 y=66 w=240 h=16
+  field export.name style=paper size=14 pad=4 x=8 y=84 w=240 h=24
+  label export.scale.name style=muted size=13 x=8 y=114 w=116 h=16
+  dial export.scale.bar style=slider size=14 x=8 y=136 w=72 h=16 graphic=bar steps=31 least=1 most=32
+  label export.scale.bar.hint visible=false
+  dial export.scale style=paper size=14 pad=4 x=88 y=132 w=36 h=24 least=1 most=32 resting=1
+  label export.scale.hint visible=false
+  label export.size style=ink size=14 x=132 y=136 w=116 h=16
+  bar export.done style=progress visible=false x=8 y=166 w=240 h=4
+  button export.write style=call size=14 x=160 y=178 w=88 h=26
+panel tip style=clear visible=false z=19 anchor=northwest x=0 y=0 w=280 h=24
+  label tip.label style=clear size=14 x=8 y=4 w=264 h=16 wrap=60

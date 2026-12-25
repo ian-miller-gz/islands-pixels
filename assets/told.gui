@@ -1,0 +1,4 @@
+style=styles.gui
+
+panel told.plate style=menu x=0 y=0 w=280 h=24
+  label told.label style=ink size=14 x=8 y=4 w=264 h=16 wrap=60

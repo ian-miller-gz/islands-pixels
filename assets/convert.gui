@@ -1,0 +1,60 @@
+style=styles.gui
+
+panel convert.window style=clear x=0 y=0 w=536 h=490
+  graph convert.before style=canvas x=8 y=34 w=256 h=256 clip=true roam=false
+  graph convert.after style=canvas x=272 y=34 w=256 h=256 clip=true roam=false
+  label convert.before.size style=ink size=13 x=8 y=291 w=256 h=16
+  label convert.after.size style=ink size=13 x=272 y=291 w=256 h=16
+  button convert.image style=place size=14 x=8 y=326 w=80 h=24
+  label convert.image.hint visible=false
+  label convert.width.name style=muted size=13 x=96 y=309 w=88 h=16
+  dial convert.width style=paper size=14 pad=4 x=96 y=326 w=88 h=24 least=1 most=4096 resting=64
+  button convert.lock style=entry x=188 y=326 w=24 h=24
+    image convert.lock.mark style=ink frame=mark.link:0,0 x=4 y=4 w=16 h=16
+  label convert.lock.hint visible=false
+  label convert.height.name style=muted size=13 x=216 y=309 w=88 h=16
+  dial convert.height style=paper size=14 pad=4 x=216 y=326 w=88 h=24 least=1 most=4096 resting=64
+  button convert.16 style=place size=14 x=312 y=326 w=36 h=24 text="16"
+  button convert.32 style=place size=14 x=357 y=326 w=36 h=24 text="32"
+  button convert.64 style=place size=14 x=402 y=326 w=36 h=24 text="64"
+  button convert.128 style=place size=14 x=447 y=326 w=36 h=24 text="128"
+  button convert.256 style=place size=14 x=492 y=326 w=36 h=24 text="256"
+  button convert.average style=place size=14 x=8 y=355 w=80 h=24
+  label convert.average.hint visible=false
+  button convert.detail style=place size=14 x=92 y=355 w=80 h=24
+  label convert.detail.hint visible=false
+  button convert.nearest style=place size=14 x=176 y=355 w=80 h=24
+  label convert.nearest.hint visible=false
+  dial convert.soft style=paper size=14 pad=4 x=272 y=355 w=24 h=24 graphic=true steps=1 least=0 most=1
+  label convert.soft.name style=ink size=14 x=302 y=359 w=120 h=16
+  label convert.soft.hint visible=false
+  label convert.colours.name style=muted size=13 x=216 y=381 w=88 h=16
+  button convert.count style=place size=14 x=8 y=398 w=64 h=24
+  label convert.count.hint visible=false
+  button convert.chosen style=place size=14 x=76 y=398 w=64 h=24
+  label convert.chosen.hint visible=false
+  button convert.all style=place size=14 x=144 y=398 w=64 h=24
+  label convert.all.hint visible=false
+  dial convert.colours.bar style=slider size=14 x=216 y=402 w=264 h=16 graphic=bar steps=27 least=1 most=28
+  label convert.colours.bar.hint visible=false
+  dial convert.colours style=paper size=14 pad=4 x=488 y=398 w=40 h=24 least=2 most=256 resting=16
+  label convert.colours.hint visible=false
+  button convert.palette style=paper size=14 visible=false x=216 y=398 w=312 h=24
+  row convert.patterns x=8 y=428 w=196 h=24 pad=4
+  button convert.diffusion style=place size=14 x=208 y=428 w=80 h=24
+  label convert.diffusion.hint visible=false
+  label convert.strength.name style=muted size=13 x=300 y=432 w=60 h=16
+  dial convert.strength.bar style=slider size=14 x=364 y=432 w=116 h=16 graphic=bar steps=100 least=0 most=100
+  label convert.strength.bar.hint visible=false
+  dial convert.strength style=paper size=14 pad=4 x=488 y=428 w=40 h=24 least=0 most=100 resting=50
+  label convert.strength.hint visible=false
+  label convert.note style=ink size=14 x=8 y=463 w=400 h=16
+  button convert.create style=call size=14 x=440 y=458 w=88 h=26
+  label convert.create.hint visible=false
+  panel convert.list style=menu visible=false z=11 clip=true x=312 y=218 w=216 h=176
+    list convert.shelf style=clear x=0 y=0 w=216 h=176 pitch=22 pad=0 quick=true pattern=convert.row
+panel convert.row style=clear visible=false
+  label convert.row.tick style=ink size=13 x=6 y=3 w=14 h=16 text="✓"
+  label convert.row.name style=ink size=13 x=22 y=3 w=186 h=16
+panel tip style=clear visible=false z=19 anchor=northwest x=0 y=0 w=280 h=24
+  label tip.label style=clear size=14 x=8 y=4 w=264 h=16 wrap=60

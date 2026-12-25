@@ -1,0 +1,10 @@
+style=styles.gui
+
+panel trial.window style=clear x=0 y=0 w=280 h=240
+  field trial.name style=paper size=14 pad=6 x=12 y=36 w=168 h=26
+  dial trial.count style=paper size=14 pad=6 x=188 y=36 w=80 h=26 least=0 most=100
+  list trial.rows style=box x=12 y=72 w=256 h=120 pitch=22 pad=2 size=14 mark=mark plain=entry rows=40 yield=true
+  button trial.cancel style=place size=14 x=108 y=202 w=72 h=28
+  button trial.apply style=call size=14 x=188 y=202 w=80 h=28
+panel tip style=clear visible=false z=19 anchor=northwest x=0 y=0 w=280 h=24
+  label tip.label style=clear size=14 x=8 y=4 w=264 h=16 wrap=60

@@ -1,0 +1,188 @@
+style=styles.gui
+
+panel tools.room style=clear anchor=stretch x=0 y=40 w=0 h=0
+  grip tools.handle style=clear axis=free carry=pointer anchor=northeast x=-8 y=0 w=240 h=20
+    panel tools.panel style=palette x=0 y=0 w=240 h=88
+      button tool.pencil style=entry x=10 y=28 w=28 h=24
+        image tool.pencil.mark style=ink frame=mark.pencil:0,0 x=6 y=4 w=16 h=16
+      label tool.pencil.hint visible=false
+      button tool.brush style=entry x=42 y=28 w=28 h=24
+        image tool.brush.mark style=ink frame=mark.brush:0,0 x=6 y=4 w=16 h=16
+      label tool.brush.hint visible=false
+      button tool.eraser style=entry x=74 y=28 w=28 h=24
+        image tool.eraser.mark style=ink frame=mark.eraser:0,0 x=6 y=4 w=16 h=16
+      label tool.eraser.hint visible=false
+      button tool.fill style=entry x=106 y=28 w=28 h=24
+        image tool.fill.mark style=ink frame=mark.fill:0,0 x=6 y=4 w=16 h=16
+      label tool.fill.hint visible=false
+      button tool.gradient style=entry x=138 y=28 w=28 h=24
+        image tool.gradient.mark style=ink frame=mark.gradient:0,0 x=6 y=4 w=16 h=16
+      label tool.gradient.hint visible=false
+      button tool.pick style=entry x=170 y=28 w=28 h=24
+        image tool.pick.mark style=ink frame=mark.pick:0,0 x=6 y=4 w=16 h=16
+      label tool.pick.hint visible=false
+      button tool.move style=entry x=202 y=28 w=28 h=24
+        image tool.move.mark style=ink frame=mark.move:0,0 x=6 y=4 w=16 h=16
+      label tool.move.hint visible=false
+      button tool.line style=entry x=10 y=56 w=28 h=24
+        image tool.line.mark style=ink frame=mark.line:0,0 x=6 y=4 w=16 h=16
+      label tool.line.hint visible=false
+      button tool.rectangle style=entry x=42 y=56 w=28 h=24
+        image tool.rectangle.mark style=ink frame=mark.rectangle:0,0 x=6 y=4 w=16 h=16
+      label tool.rectangle.hint visible=false
+      button tool.ellipse style=entry x=74 y=56 w=28 h=24
+        image tool.ellipse.mark style=ink frame=mark.ellipse:0,0 x=6 y=4 w=16 h=16
+      label tool.ellipse.hint visible=false
+      button tool.marquee style=entry x=106 y=56 w=28 h=24
+        image tool.marquee.mark style=ink frame=mark.marquee:0,0 x=6 y=4 w=16 h=16
+      label tool.marquee.hint visible=false
+      button tool.ellipse.marquee style=entry x=138 y=56 w=28 h=24
+        image tool.ellipse.marquee.mark style=ink frame=mark.elliptical:0,0 x=6 y=4 w=16 h=16
+      label tool.ellipse.marquee.hint visible=false
+      button tool.lasso style=entry x=170 y=56 w=28 h=24
+        image tool.lasso.mark style=ink frame=mark.lasso:0,0 x=6 y=4 w=16 h=16
+      label tool.lasso.hint visible=false
+      button tool.wand style=entry x=202 y=56 w=28 h=24
+        image tool.wand.mark style=ink frame=mark.wand:0,0 x=6 y=4 w=16 h=16
+      label tool.wand.hint visible=false
+      panel brush.options style=clear visible=false x=0 y=88 w=240 h=56
+        label brush.size.name style=ink size=14 x=12 y=4 w=60 h=16
+        dial brush.size.bar style=slider size=14 x=56 y=4 w=94 h=16 graphic=bar steps=63 least=1 most=64
+        label brush.size.bar.hint visible=false
+        dial brush.size style=paper size=14 pad=4 x=156 y=0 w=36 h=24 least=1 most=64 steps=63 resting=1
+        label brush.size.hint visible=false
+        button brush.tip style=paper x=204 y=0 w=24 h=24
+          image brush.tip.mark style=ink frame=mark.round:0,0 x=4 y=4 w=16 h=16
+        label brush.tip.hint visible=false
+        dial brush.corner style=paper size=14 pad=4 x=12 y=29 w=22 h=22 graphic=true steps=1 least=0 most=1
+        label brush.corner.name style=ink size=14 x=42 y=32 w=186 h=16
+        label brush.corner.hint visible=false
+      panel fill.options style=clear visible=false x=0 y=88 w=240 h=112
+        label fill.tolerance.name style=ink size=14 x=12 y=4 w=84 h=16
+        dial fill.tolerance.bar style=slider size=14 x=92 y=4 w=92 h=16 graphic=bar steps=255 least=0 most=255
+        label fill.tolerance.bar.hint visible=false
+        dial fill.tolerance style=paper size=14 pad=4 x=192 y=0 w=36 h=24 least=0 most=255 steps=255 resting=0
+        label fill.tolerance.hint visible=false
+        button fill.region style=selected size=14 x=12 y=28 w=106 h=24
+        button fill.every style=place size=14 x=122 y=28 w=106 h=24
+        label fill.every.hint visible=false
+        button fill.aimed style=selected size=14 x=12 y=56 w=106 h=24
+        button fill.shown style=place size=14 x=122 y=56 w=106 h=24
+        label fill.shown.hint visible=false
+        dial fill.corners style=paper size=14 pad=4 x=12 y=85 w=22 h=22 graphic=true steps=1 least=0 most=1
+        label fill.corners.name style=ink size=14 x=42 y=88 w=186 h=16
+        label fill.corners.hint visible=false
+      panel gradient.options style=clear visible=false x=0 y=88 w=240 h=112
+        button gradient.linear style=selected size=14 x=12 y=0 w=106 h=24
+        button gradient.radial style=place size=14 x=122 y=0 w=106 h=24
+        row gradient.patterns x=10 y=28 w=220 h=24 pad=4
+        label gradient.steps.name style=ink size=14 x=12 y=60 w=84 h=16
+        dial gradient.steps.bar style=slider size=14 x=92 y=60 w=92 h=16 graphic=bar steps=14 least=2 most=16
+        label gradient.steps.bar.hint visible=false
+        dial gradient.steps style=paper size=14 pad=4 x=192 y=56 w=36 h=24 least=2 most=16 steps=14 resting=2
+        label gradient.steps.hint visible=false
+        dial gradient.region style=paper size=14 pad=4 x=12 y=85 w=22 h=22 graphic=true steps=1 least=0 most=1
+        label gradient.region.name style=ink size=14 x=42 y=88 w=186 h=16
+        label gradient.region.hint visible=false
+      panel pick.options style=clear visible=false x=0 y=88 w=240 h=24
+        button pick.shown style=selected size=14 x=12 y=0 w=106 h=24
+        label pick.shown.hint visible=false
+        button pick.aimed style=place size=14 x=122 y=0 w=106 h=24
+        label pick.aimed.hint visible=false
+      panel shape.options style=clear visible=false x=0 y=88 w=240 h=112
+        label shape.size.name style=ink size=14 x=12 y=4 w=84 h=16
+        dial shape.size.bar style=slider size=14 x=92 y=4 w=92 h=16 graphic=bar steps=63 least=1 most=64
+        label shape.size.bar.hint visible=false
+        dial shape.size style=paper size=14 pad=4 x=192 y=0 w=36 h=24 least=1 most=64 steps=63 resting=1
+        label shape.size.hint visible=false
+        button shape.outline style=selected size=14 x=12 y=28 w=106 h=24
+        button shape.filled style=place size=14 x=122 y=28 w=106 h=24
+        dial shape.even style=paper size=14 pad=4 x=12 y=57 w=22 h=22 graphic=true steps=1 least=0 most=1
+        label shape.even.name style=ink size=14 x=42 y=60 w=186 h=16
+        label shape.even.hint visible=false
+        dial shape.centred style=paper size=14 pad=4 x=12 y=85 w=22 h=22 graphic=true steps=1 least=0 most=1
+        label shape.centred.name style=ink size=14 x=42 y=88 w=186 h=16
+        label shape.centred.hint visible=false
+      panel marquee.options style=clear visible=false x=0 y=88 w=240 h=84
+        dial marquee.square style=paper size=14 pad=4 x=12 y=1 w=22 h=22 graphic=true steps=1 least=0 most=1
+        label marquee.square.name style=ink size=14 x=42 y=4 w=54 h=16
+        dial marquee.centred style=paper size=14 pad=4 x=100 y=1 w=22 h=22 graphic=true steps=1 least=0 most=1
+        label marquee.centred.name style=ink size=14 x=130 y=4 w=98 h=16
+        dial marquee.snapped style=paper size=14 pad=4 x=12 y=29 w=22 h=22 graphic=true steps=1 least=0 most=1
+        label marquee.snapped.name style=ink size=14 x=42 y=32 w=186 h=16
+        dial marquee.fixed style=paper size=14 pad=4 x=12 y=57 w=22 h=22 graphic=true steps=1 least=0 most=1
+        label marquee.fixed.name style=ink size=14 x=42 y=60 w=86 h=16
+        dial marquee.width style=paper size=14 pad=6 x=130 y=56 w=46 h=24 least=1 most=4096 resting=16
+        label marquee.width.hint visible=false
+        dial marquee.height style=paper size=14 pad=6 x=182 y=56 w=46 h=24 least=1 most=4096 resting=16
+        label marquee.height.hint visible=false
+      panel lasso.options style=clear visible=false x=0 y=88 w=240 h=0
+      panel wand.options style=clear visible=false x=0 y=88 w=240 h=112
+        label wand.tolerance.name style=ink size=14 x=12 y=4 w=84 h=16
+        dial wand.tolerance.bar style=slider size=14 x=92 y=4 w=92 h=16 graphic=bar steps=255 least=0 most=255
+        label wand.tolerance.bar.hint visible=false
+        dial wand.tolerance style=paper size=14 pad=4 x=192 y=0 w=36 h=24 least=0 most=255 steps=255 resting=0
+        label wand.tolerance.hint visible=false
+        button wand.region style=selected size=14 x=12 y=28 w=106 h=24
+        button wand.every style=place size=14 x=122 y=28 w=106 h=24
+        label wand.every.hint visible=false
+        button wand.aimed style=selected size=14 x=12 y=56 w=106 h=24
+        button wand.shown style=place size=14 x=122 y=56 w=106 h=24
+        label wand.shown.hint visible=false
+        dial wand.corners style=paper size=14 pad=4 x=12 y=85 w=22 h=22 graphic=true steps=1 least=0 most=1
+        label wand.corners.name style=ink size=14 x=42 y=88 w=186 h=16
+        label wand.corners.hint visible=false
+      panel select.rows style=clear visible=false x=0 y=88 w=240 h=56
+        button select.new style=selected x=12 y=0 w=28 h=24
+          image select.new.mark style=ink frame=mark.replace:0,0 x=6 y=4 w=16 h=16
+        label select.new.hint visible=false
+        button select.add style=place x=44 y=0 w=28 h=24
+          image select.add.mark style=ink frame=mark.add:0,0 x=6 y=4 w=16 h=16
+        label select.add.hint visible=false
+        button select.subtract style=place x=76 y=0 w=28 h=24
+          image select.subtract.mark style=ink frame=mark.subtract:0,0 x=6 y=4 w=16 h=16
+        label select.subtract.hint visible=false
+        button select.intersect style=place x=108 y=0 w=28 h=24
+          image select.intersect.mark style=ink frame=mark.intersect:0,0 x=6 y=4 w=16 h=16
+        label select.intersect.hint visible=false
+        button select.all style=place size=14 x=12 y=28 w=32 h=24
+        label select.all.hint visible=false
+        button select.none style=place size=14 x=48 y=28 w=40 h=24
+        label select.none.hint visible=false
+        button select.invert style=place size=14 x=92 y=28 w=58 h=24
+        label select.invert.hint visible=false
+        button select.reselect style=place size=14 x=154 y=28 w=74 h=24
+        label select.reselect.hint visible=false
+      panel move.options style=clear visible=false x=0 y=88 w=240 h=84
+        dial move.outline style=paper size=14 pad=4 x=12 y=1 w=22 h=22 graphic=true steps=1 least=0 most=1
+        label move.outline.name style=ink size=14 x=42 y=4 w=186 h=16
+        label move.outline.hint visible=false
+        dial move.cover style=paper size=14 pad=4 x=12 y=29 w=22 h=22 graphic=true steps=1 least=0 most=1
+        label move.cover.name style=ink size=14 x=42 y=32 w=186 h=16
+        label move.cover.hint visible=false
+      panel turn.rows style=clear visible=false x=0 y=88 w=240 h=28
+        button turn.left style=place x=12 y=0 w=28 h=24
+          image turn.left.mark style=ink frame=mark.leftward:0,0 x=6 y=4 w=16 h=16
+        label turn.left.hint visible=false
+        button turn.right style=place x=44 y=0 w=28 h=24
+          image turn.right.mark style=ink frame=mark.rightward:0,0 x=6 y=4 w=16 h=16
+        label turn.right.hint visible=false
+        button turn.across style=place x=76 y=0 w=28 h=24
+          image turn.across.mark style=ink frame=mark.across:0,0 x=6 y=4 w=16 h=16
+        label turn.across.hint visible=false
+        button turn.down style=place x=108 y=0 w=28 h=24
+          image turn.down.mark style=ink frame=mark.down:0,0 x=6 y=4 w=16 h=16
+        label turn.down.hint visible=false
+        label turn.scale.name style=ink size=14 x=146 y=4 w=42 h=16
+        dial turn.scale style=paper size=14 pad=4 x=192 y=0 w=36 h=24 least=1 most=8 steps=7 resting=1
+        label turn.scale.hint visible=false
+    button tools.dock style=entry size=14 x=218 y=0 w=20 h=20 text="◨"
+    label tools.dock.hint visible=false
+  label tools.handle.hint visible=false
+panel pick.plate style=ring visible=false z=20 x=0 y=0 w=32 h=24
+  panel pick.plate.light style=ring.light x=1 y=1 w=30 h=22
+    image pick.plate.clear frame=colour.sample:0,0 x=1 y=1 w=28 h=20
+    panel pick.plate.new style=dark x=1 y=1 w=28 h=10
+    panel pick.plate.old style=dark x=1 y=11 w=28 h=10
+panel tip style=clear visible=false z=19 anchor=northwest x=0 y=0 w=280 h=24
+  label tip.label style=clear size=14 x=8 y=4 w=264 h=16 wrap=60

@@ -1,0 +1,16 @@
+style=styles.gui
+
+panel recover.window style=clear x=0 y=0 w=360 h=314
+  list recover.rows style=clear x=8 y=32 w=344 h=240 pitch=48 pad=0 plain=row mark=outline pattern=recover.row yield=true
+  label recover.none style=muted size=14 visible=false x=12 y=48 w=328 h=16
+  button recover.drop style=paper size=14 visible=false anchor=southeast x=-104 y=-8 w=88 h=26
+  label recover.drop.hint visible=false
+  button recover.take style=call size=14 visible=false anchor=southeast x=-8 y=-8 w=88 h=26
+  button recover.open style=call size=14 anchor=southeast x=-8 y=-8 w=88 h=26
+panel recover.row style=clear visible=false
+  label recover.row.name style=ink size=14 x=52 y=6 w=156 h=16
+  label recover.row.facts style=muted size=12 x=52 y=26 w=168 h=16
+  label recover.row.time style=muted size=12 x=220 y=7 w=116 h=16
+  label recover.row.cause style=muted size=12 x=220 y=26 w=116 h=16
+panel tip style=clear visible=false z=19 anchor=northwest x=0 y=0 w=280 h=24
+  label tip.label style=clear size=14 x=8 y=4 w=264 h=16 wrap=60

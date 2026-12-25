@@ -1,0 +1,57 @@
+style=styles.gui
+
+panel shelf.window style=clear x=0 y=0 w=420 h=380
+  button shelf.group.0 style=place size=13 x=8 y=32 w=96 h=24
+  button shelf.group.1 style=place size=13 x=8 y=58 w=96 h=24
+  button shelf.group.2 style=place size=13 x=8 y=84 w=96 h=24
+  button shelf.group.3 style=place size=13 x=8 y=110 w=96 h=24
+  button shelf.group.4 style=place size=13 x=8 y=136 w=96 h=24
+  button shelf.group.5 style=place size=13 x=8 y=162 w=96 h=24
+  button shelf.group.6 style=place size=13 x=8 y=188 w=96 h=24
+  button shelf.group.7 style=place size=13 x=8 y=214 w=96 h=24
+  button shelf.import style=paper size=14 x=8 y=316 w=96 h=26
+  label shelf.import.hint visible=false
+  button shelf.export style=paper size=14 x=8 y=346 w=96 h=26
+  label shelf.export.hint visible=false
+  list shelf.rows style=clear x=112 y=32 w=300 h=340 pitch=34 pad=0 plain=row mark=outline pattern=kept quick=true
+  label shelf.none style=muted size=13 visible=false x=124 y=44 w=276 h=16
+panel kept style=clear visible=false
+  label kept.head style=muted size=13 visible=false x=6 y=14 w=280 h=16
+  panel kept.aimed style=mark visible=false x=1 y=1 w=290 h=32
+  label kept.name style=ink size=13 x=6 y=2 w=226 h=15
+  label kept.count style=muted size=13 x=240 y=2 w=46 h=15
+  panel kept.strip style=clear x=6 y=19 w=280 h=11
+    panel kept.strip.0 style=dark visible=false x=0 y=0 w=8 h=11
+    panel kept.strip.1 style=dark visible=false x=8 y=0 w=9 h=11
+    panel kept.strip.2 style=dark visible=false x=17 y=0 w=9 h=11
+    panel kept.strip.3 style=dark visible=false x=26 y=0 w=9 h=11
+    panel kept.strip.4 style=dark visible=false x=35 y=0 w=8 h=11
+    panel kept.strip.5 style=dark visible=false x=43 y=0 w=9 h=11
+    panel kept.strip.6 style=dark visible=false x=52 y=0 w=9 h=11
+    panel kept.strip.7 style=dark visible=false x=61 y=0 w=9 h=11
+    panel kept.strip.8 style=dark visible=false x=70 y=0 w=8 h=11
+    panel kept.strip.9 style=dark visible=false x=78 y=0 w=9 h=11
+    panel kept.strip.10 style=dark visible=false x=87 y=0 w=9 h=11
+    panel kept.strip.11 style=dark visible=false x=96 y=0 w=9 h=11
+    panel kept.strip.12 style=dark visible=false x=105 y=0 w=8 h=11
+    panel kept.strip.13 style=dark visible=false x=113 y=0 w=9 h=11
+    panel kept.strip.14 style=dark visible=false x=122 y=0 w=9 h=11
+    panel kept.strip.15 style=dark visible=false x=131 y=0 w=9 h=11
+    panel kept.strip.16 style=dark visible=false x=140 y=0 w=8 h=11
+    panel kept.strip.17 style=dark visible=false x=148 y=0 w=9 h=11
+    panel kept.strip.18 style=dark visible=false x=157 y=0 w=9 h=11
+    panel kept.strip.19 style=dark visible=false x=166 y=0 w=9 h=11
+    panel kept.strip.20 style=dark visible=false x=175 y=0 w=8 h=11
+    panel kept.strip.21 style=dark visible=false x=183 y=0 w=9 h=11
+    panel kept.strip.22 style=dark visible=false x=192 y=0 w=9 h=11
+    panel kept.strip.23 style=dark visible=false x=201 y=0 w=9 h=11
+    panel kept.strip.24 style=dark visible=false x=210 y=0 w=8 h=11
+    panel kept.strip.25 style=dark visible=false x=218 y=0 w=9 h=11
+    panel kept.strip.26 style=dark visible=false x=227 y=0 w=9 h=11
+    panel kept.strip.27 style=dark visible=false x=236 y=0 w=9 h=11
+    panel kept.strip.28 style=dark visible=false x=245 y=0 w=8 h=11
+    panel kept.strip.29 style=dark visible=false x=253 y=0 w=9 h=11
+    panel kept.strip.30 style=dark visible=false x=262 y=0 w=9 h=11
+    panel kept.strip.31 style=dark visible=false x=271 y=0 w=9 h=11
+panel tip style=clear visible=false z=19 anchor=northwest x=0 y=0 w=280 h=24
+  label tip.label style=clear size=14 x=8 y=4 w=264 h=16 wrap=60

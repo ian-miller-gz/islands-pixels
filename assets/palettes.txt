@@ -1,0 +1,182 @@
+# id	name	colours or bits: the machines, then machine	name	colours: the palettes
+machine	nes	NES	set	666666 071c9a 2c07a4 4f008c 660058 6c0217 5f1500 412c00 1c4100 004e00 005000 004632 003370 000000 aeaeae 304df4 6131ff 9020e2 af1d9d b72a45 a54300 7e6200 4d7d00 1f8f00 009112 008469 0a6bbc ffffff 7f9cff b180ff e06eff ff6ced ff7995 f59241 ceb108 9dcd00 6edf1b 4ee260 46d4b9 58bbff 4e4e4e cad6ff dfcbff f2c3ff ffc2f8 ffc8d3 fbd2b1 ebdf99 d6eb94 c3f2a1 b6f3be b3ede2 bae3ff b6b6b6
+machine	gameboy	Game Boy	set	0f380f 306230 8bac0f 9bbc0f
+machine	pocket	Game Boy Pocket	set	000000 555555 aaaaaa ffffff
+machine	virtualboy	Virtual Boy	set	000000 550000 aa0000 ff0000
+machine	mastersystem	Master System	set	000000 000055 0000aa 0000ff 005500 005555 0055aa 0055ff 00aa00 00aa55 00aaaa 00aaff 00ff00 00ff55 00ffaa 00ffff 550000 550055 5500aa 5500ff 555500 555555 5555aa 5555ff 55aa00 55aa55 55aaaa 55aaff 55ff00 55ff55 55ffaa 55ffff aa0000 aa0055 aa00aa aa00ff aa5500 aa5555 aa55aa aa55ff aaaa00 aaaa55 aaaaaa aaaaff aaff00 aaff55 aaffaa aaffff ff0000 ff0055 ff00aa ff00ff ff5500 ff5555 ff55aa ff55ff ffaa00 ffaa55 ffaaaa ffaaff ffff00 ffff55 ffffaa ffffff
+machine	atari2600	Atari 2600	set	050505 272727 494949 6b6b6b 8d8d8d aeaeae d0d0d0 f2f2f2 56004b 721967 8d3582 a8509d c46bb9 df87d4 faa2ef ffbdff 5b041e 771f39 923b55 ad5670 c9718b e48da7 ffa8c2 ffc3dd 551000 702b0d 8b4728 a76243 c27d5f dd997a f9b495 ffcfb1 441f00 5f3b00 7b5605 967120 b18d3c cda857 e8c372 ffdf8e 2c2f00 484a00 636600 7e810d 9a9c29 b5b844 d0d35f ecee7b 133c00 2e5700 497300 658e0f 80a92a 9bc545 b7e061 d2fb7c 004400 175f00 327a09 4e9624 69b13f 84cc5b a0e876 bbff91 076012 237b2d 3e9649 59b264 75cd7f 90e89b abffb6 003e24 025a3f 1e755b 399076 54ab91 70c7ad 8be2c8 a6fde3 003251 094e6c 246987 3f84a3 5ba0be 76bbd9 91d6f5 adf1ff 002374 193e8f 355aab 5075c6 6b90e1 87acfd a2c7ff bde2ff 161387 312fa2 4c4abd 6865d9 8381f4 9e9cff bab7ff d5d2ff 300686 4b22a1 663dbc 8258d7 9d74f3 b88fff d4aaff efc6ff 470070 621a8c 7d35a7 9951c2 b46cde cf87f9 eba3ff ffbeff 56004c a8509e c36bb9 faa2f0
+machine	atari800	Atari 800	set	050505 151515 252525 353535 444444 545454 646464 747474 848484 939393 a3a3a3 b3b3b3 c3c3c3 d3d3d3 e2e2e2 f2f2f2 56004b 630b58 701765 7d2472 89317e 963e8b a34a98 b057a5 bc64b1 c971be d67dcb e38ad8 ef97e4 fca4f1 ffb0fe ffbdff 5b041e 68112b 751e38 822a44 8e3751 9b445e a8516b b55d77 c16a84 ce7791 db849e e890aa f49db7 ffaac4 ffb7d1 ffc3dd 551000 621d00 6e2a0b 7b3618 884324 955031 a15d3e ae694b bb7657 c88364 d49071 e19c7e eea98a fbb697 ffc3a4 ffcfb1 441f00 512c00 5e3900 6a4600 775201 845f0e 916c1b 9d7928 aa8534 b79241 c49f4e d0ac5b ddb867 eac574 f7d281 ffdf8e 2c2f00 393c00 464900 535500 5f6200 6c6f00 797c08 868815 929521 9fa22e acaf3b b9bb48 c5c854 d2d561 dfe26e ecee7b 133c00 1f4900 2c5600 396200 466f00 527c00 5f8909 6c9516 79a223 85af30 92bc3c 9fc849 acd556 b8e263 c5ef6f d2fb7c 004400 085000 155d00 226a00 2f7705 3b8312 48901f 559d2b 62aa38 6eb645 7bc352 88d05e 95dd6b a1e978 aef685 bbff91 005104 065e10 126b1d 1f772a 2c8437 399143 459e50 52aa5d 5fb76a 6cc476 78d183 85dd90 92ea9d 9ff7a9 abffb6 003e24 004b31 01583e 0d644a 1a7157 277e64 348b71 40977d 4da48a 5ab197 67bea4 73cab0 80d7bd 8de4ca 9af1d7 a6fde3 003251 003f5d 074c6a 145877 206584 2d7290 3a7f9d 478baa 5398b7 60a5c3 6db2d0 7abedd 86cbea 93d8f6 a0e5ff adf1ff 002374 0b3081 183c8d 24499a 3156a7 3e63b4 4b6fc0 577ccd 6489da 7196e7 7ea2f3 8aafff 97bcff a4c9ff b1d5ff bde2ff 161387 232094 2f2da0 3c39ad 4946ba 5653c7 6260d3 6f6ce0 7c79ed 8986fa 9593ff a29fff afacff bcb9ff c8c6ff d5d2ff 300686 3c1392 49209f 562dac 6339b9 6f46c5 7c53d2 8960df 966cec a279f8 af86ff bc93ff c99fff d5acff e2b9ff efc6ff 470070 530b7d 60188a 6d2597 7a32a3 863eb0 934bbd a058ca ad65d6 b971e3 c67ef0 d38bfd e098ff eca4ff f9b1ff ffbeff 56004c 7c2472 89317f af57a5 bc64b2 e28ad8 ef97e5
+machine	intellivision	Intellivision	set	000000 002dff ff3d10 c9cfab 386b3f 00a756 faea50 fffcff bdacc8 24b8ff ffb41f 546e00 ff4e57 a496ff 75cc80 b51a58
+machine	msx	MSX and ColecoVision	set	000000 21c842 5edc78 5455ed 7d76fc d4524d 42ebf5 fc5554 ff7978 d4c154 e6ce80 21b03b c95bba cccccc ffffff
+machine	msx2	MSX2	set	000000 000055 0000aa 0000ff 002400 002455 0024aa 0024ff 004900 004955 0049aa 0049ff 006d00 006d55 006daa 006dff 009200 009255 0092aa 0092ff 00b600 00b655 00b6aa 00b6ff 00db00 00db55 00dbaa 00dbff 00ff00 00ff55 00ffaa 00ffff 240000 240055 2400aa 2400ff 242400 242455 2424aa 2424ff 244900 244955 2449aa 2449ff 246d00 246d55 246daa 246dff 249200 249255 2492aa 2492ff 24b600 24b655 24b6aa 24b6ff 24db00 24db55 24dbaa 24dbff 24ff00 24ff55 24ffaa 24ffff 490000 490055 4900aa 4900ff 492400 492455 4924aa 4924ff 494900 494955 4949aa 4949ff 496d00 496d55 496daa 496dff 499200 499255 4992aa 4992ff 49b600 49b655 49b6aa 49b6ff 49db00 49db55 49dbaa 49dbff 49ff00 49ff55 49ffaa 49ffff 6d0000 6d0055 6d00aa 6d00ff 6d2400 6d2455 6d24aa 6d24ff 6d4900 6d4955 6d49aa 6d49ff 6d6d00 6d6d55 6d6daa 6d6dff 6d9200 6d9255 6d92aa 6d92ff 6db600 6db655 6db6aa 6db6ff 6ddb00 6ddb55 6ddbaa 6ddbff 6dff00 6dff55 6dffaa 6dffff 920000 920055 9200aa 9200ff 922400 922455 9224aa 9224ff 924900 924955 9249aa 9249ff 926d00 926d55 926daa 926dff 929200 929255 9292aa 9292ff 92b600 92b655 92b6aa 92b6ff 92db00 92db55 92dbaa 92dbff 92ff00 92ff55 92ffaa 92ffff b60000 b60055 b600aa b600ff b62400 b62455 b624aa b624ff b64900 b64955 b649aa b649ff b66d00 b66d55 b66daa b66dff b69200 b69255 b692aa b692ff b6b600 b6b655 b6b6aa b6b6ff b6db00 b6db55 b6dbaa b6dbff b6ff00 b6ff55 b6ffaa b6ffff db0000 db0055 db00aa db00ff db2400 db2455 db24aa db24ff db4900 db4955 db49aa db49ff db6d00 db6d55 db6daa db6dff db9200 db9255 db92aa db92ff dbb600 dbb655 dbb6aa dbb6ff dbdb00 dbdb55 dbdbaa dbdbff dbff00 dbff55 dbffaa dbffff ff0000 ff0055 ff00aa ff00ff ff2400 ff2455 ff24aa ff24ff ff4900 ff4955 ff49aa ff49ff ff6d00 ff6d55 ff6daa ff6dff ff9200 ff9255 ff92aa ff92ff ffb600 ffb655 ffb6aa ffb6ff ffdb00 ffdb55 ffdbaa ffdbff ffff00 ffff55 ffffaa ffffff
+machine	c64	Commodore 64	set	000000 ffffff 68372b 70a4b2 6f3d86 588d43 352879 b8c76f 6f4f25 433900 9a6759 444444 6c6c6c 9ad284 6c5eb5 959595
+machine	vic20	VIC-20	set	000000 ffffff 782922 87d6dd aa5fb6 55a049 40318d bfce72 aa7449 eab489 b86962 c7ffff ea9ff6 94e089 8071cc ffffb2
+machine	spectrum	ZX Spectrum	set	000000 0000d7 d70000 d700d7 00d700 00d7d7 d7d700 d7d7d7 0000ff ff0000 ff00ff 00ff00 00ffff ffff00 ffffff
+machine	cpc	Amstrad CPC	set	000000 000080 0000ff 800000 800080 8000ff ff0000 ff0080 ff00ff 008000 008080 0080ff 808000 808080 8080ff ff8000 ff8080 ff80ff 00ff00 00ff80 00ffff 80ff00 80ff80 80ffff ffff00 ffff80 ffffff
+machine	bbc	BBC Micro	set	000000 ff0000 00ff00 ffff00 0000ff ff00ff 00ffff ffffff
+machine	apple2	Apple II	set	000000 722640 40337f e434fe 0e5940 808080 1b9afe bfb3ff 404c00 e46501 f1a6bf 1bcb01 bfcc80 8dd9bf ffffff
+machine	macintosh	Macintosh	set	000000 ffffff
+machine	cga	CGA	set	000000 0000aa 00aa00 00aaaa aa0000 aa00aa aa5500 aaaaaa 555555 5555ff 55ff55 55ffff ff5555 ff55ff ffff55 ffffff
+machine	ega	EGA	set	000000 000055 0000aa 0000ff 005500 005555 0055aa 0055ff 00aa00 00aa55 00aaaa 00aaff 00ff00 00ff55 00ffaa 00ffff 550000 550055 5500aa 5500ff 555500 555555 5555aa 5555ff 55aa00 55aa55 55aaaa 55aaff 55ff00 55ff55 55ffaa 55ffff aa0000 aa0055 aa00aa aa00ff aa5500 aa5555 aa55aa aa55ff aaaa00 aaaa55 aaaaaa aaaaff aaff00 aaff55 aaffaa aaffff ff0000 ff0055 ff00aa ff00ff ff5500 ff5555 ff55aa ff55ff ffaa00 ffaa55 ffaaaa ffaaff ffff00 ffff55 ffffaa ffffff
+machine	pico8	PICO-8	set	000000 1d2b53 7e2553 008751 ab5236 5f574f c2c3c7 fff1e8 ff004d ffa300 ffec27 00e436 29adff 83769c ff77a8 ffccaa
+machine	snes	SNES	bits	5 5 5
+machine	gbc	Game Boy Color	bits	5 5 5
+machine	gba	Game Boy Advance	bits	5 5 5
+machine	megadrive	Mega Drive	bits	3 3 3
+machine	gamegear	Game Gear	bits	4 4 4
+machine	pcengine	PC Engine	bits	3 3 3
+machine	amiga	Amiga	bits	4 4 4
+machine	atarist	Atari ST	bits	3 3 3
+machine	vga	VGA	bits	6 6 6
+palette	-	Ink and Paper	2a2320 f3ead7
+palette	-	Night Lamp	1b1f3b ffd27a
+palette	-	Moss Print	1f3327 c9e3a4
+palette	-	Cyanotype	12355b dcebf2
+palette	-	Brick and Cream	7d2b22 f6e3c5
+palette	-	Violet Neon	26103f ff7ad9
+palette	-	Copper Plate	3a1f14 e8a36b
+palette	-	Slate and Mint	26323d a9ecd0
+palette	-	Harvest Moon	2d1b33 e8743b ffe3a3
+palette	-	Tide Line	0f2e4a 3f8f9f e9f1dc
+palette	-	Pine Cabin	1e2f28 9a6a3a efe0b9
+palette	-	Rose Garden	3b1730 c74668 f9d6c6
+palette	-	Three Greys	222222 888888 eeeeee
+palette	-	Lagoon	0b2b33 1fa39a f7f3c6
+palette	-	Cherry Soda	2a0d1c e03650 ffe9e2
+palette	-	Dust Road	40301f b98a54 f4e4c4
+palette	-	Ultraviolet	1a1040 7a45d6 e7d5ff
+palette	-	Traffic	1f8a4c f2b632 d93a30
+palette	-	Lantern Festival	1d1430 8c2f4f f07f3c ffe08a
+palette	-	Forest Floor	1c2416 4b5d2a 94993f e4d69a
+palette	-	Harbour Dawn	1f2747 5a5f8f d98f8b fbe3c0
+palette	-	Glacier	11263b 2f6690 81c3d7 f1f8fa
+palette	-	Old Photograph	2b2118 6f553c b89b74 f0e2c6
+palette	-	Bubblegum	3a1f4d b04a93 ff8fb5 ffe4ea
+palette	-	Swamp Witch	201a2e 4a3a63 6b9a4a d5e27a
+palette	-	Ember	1a0f12 6b1f1c d9531e ffc65c
+palette	-	Arcade Night	0d0b1f 3b1c78 e23c8d 5ff0e0
+palette	-	Desert Noon	5b2c1f b8642f e7b566 fbf0d0
+palette	-	Deep Sea	06121f 0e3b52 1f7f86 9fe3c6
+palette	-	Vineyard	26121f 63284a 7e8f3e e2d9a2
+palette	-	Winter Birch	23262e 6d7480 b9bfc2 f6f5f0
+palette	-	Clay Pot	2e1a17 7f3f2e c98154 f2d5ac
+palette	-	Mint Chocolate	2a1a17 5c3b30 7fcfa5 e4f7e3
+palette	-	Signal Flags	14213d d1343b f7c948 f4f4f0
+palette	-	Blue Hour	10132b 34407d 7f86c9 f3c9a5
+palette	-	Lichen	2a2f2b 5e6f5c a3b18a e6e8cf
+palette	-	Candle Wax	241612 8a4a2c e2a65a fff3d1
+palette	-	Thunder Plum	17131f 453750 8d7a9b ded3dc
+palette	-	Soft Rain	27323a 4f6b7a 86a3a8 c0cfc4 f2efe0
+palette	-	Fox Tail	24151a 6e2a26 c4552b f0984a fbe6c1
+palette	-	Tea House	2a2a22 5b5a3c 98874e d3b578 f5e8c7
+palette	-	Coral Reef	13293d 16697a 3fb8a8 ff8c69 ffe2c4
+palette	-	Night Market	14122b 4a1f5c b52f6b f27b35 ffe066
+palette	-	Meadow	22331f 3f7038 86b049 dcd05a fff6cc
+palette	-	Polar Bear	1b2a41 3e5c76 748cab c9d6df fdfdf8
+palette	-	Mulberry	1f0f24 55204f 9a3a6c d97b8b f7d3c4
+palette	-	Copper Coast	1c2b2d 2f5d62 5e8b7e d08c60 f3dfc1
+palette	-	Peach Fuzz	4a2c36 8f4f55 d98275 f7b89b ffe8d6
+palette	-	Circus Tent	241a2e 2f5b9c c8323c f2a93b fdf3dc 5da66a
+palette	-	Rock Pool	14222b 2a4d53 4f8a7b a8b87a e6d3a3 d9775f
+palette	-	Autumn Walk	2a1b1a 5d2f23 9b4a26 cf7d2e e6b455 6a7037
+palette	-	Toy Box	2b2d42 d64550 f4a259 f9e07f 5b8e7d 4a7fb5
+palette	-	Haunted House	13111c 2e2545 5a3d78 8fae5a d8e27c e07a3f
+palette	-	Sea Glass	1d3c45 3b7a78 73b8a0 b7dfc3 e9f3df c9a77c
+palette	-	Strawberry Farm	3a1c22 8f2436 dd4a55 ff9c8a 5f8b3d c5d86d
+palette	-	Space Dust	0c0a18 2b1d4a 5b2f86 a44bb0 ee7fb4 ffd9d2
+palette	-	Cave Lamp	120f14 33262c 5f4238 9c6b41 dba85b fbe8a6
+palette	-	Pocket Adventure	1a1c2c 5a2b4f b43e48 ee8b52 f7d77a 4f9a5a 3a6ea5 f3f0e6
+palette	-	Paper Craft	3b3535 8d5a4a d98e63 f0cb8a 93a86b 5c8a8a 6d6a94 f7efe0
+palette	-	Midnight Diner	0e1020 2b2350 6a2c6b c43c62 f4774a ffc766 3aa6a0 e9f7ee
+palette	-	Orchard	28211f 6a3a2b a8542f e0903d f2d16b 8ea843 47703c f8f0d6
+palette	-	Ice Cavern	0d1b2e 1f3b61 336b95 4fa3bd 8fd3d1 d5f2e3 8d7fc4 f4f7ff
+palette	-	Rust Belt	1b1a1e 3c3a42 6c6467 a59386 7a3422 bf5b2c e8994d f1e1c4
+palette	-	Garden Party	2f2a3f 7b4a86 cc6a9b f6a6a1 fbe2b2 a7c66c 4d9478 4c6fa8
+palette	-	Sepia Eight	1d1511 3b2a20 5c4331 7f6046 a4815f c5a47e e1c9a4 f8ecd4
+palette	-	Neon Alley	0a0a14 251a4a 5a1f8f c22bb0 ff4f8b ffb84d 3df2c0 f5f5ff
+palette	-	Tundra	20272b 415056 6c7f7e 9fae9f cfd2b8 b1835d 7b4d43 f3f1e4
+palette	-	Dungeon Eight	16141d 38324a 6a5f72 a39a94 7a2e2e c7803f 4a6b45 ece2c0
+palette	-	Beach Umbrella	17395c 2c8ab0 7fd0cf f6eec9 e9c46a f08a4b d8434e 6b2d4a
+palette	-	Woodcut	1a1512 4a2f22 8a5a34 c99a58 efe0b6 3c4a3e 6d7f5e a5442f
+palette	-	Fairground	1f1a3a 3f3f9a 3c9bd6 74d6a4 f5e663 f59b3a e2455a fdf6f0
+palette	-	Quiet Library	211c1f 4b3a35 7a5b45 a98a62 d6c08f f2e8cd 4f5f55 7a3b3c
+palette	-	Lava Tube	0f0a0d 2c1218 5c1a1e 9e2a1f dd5320 f79a2e ffdd6b fff7d8
+palette	-	Village Ten	1e1a24 5b4a5e b7a79c f7efdc 4a2420 b9543c f2b06a 24443f 6fa35a d9e08a
+palette	-	Harbour Ten	101c2c 2e506a 6892a7 bfe0dc 3a1d2b a63d4a f29a6c 6a5535 c7a65c f6e9b8
+palette	-	Moonlit Ten	0b0d1d 242a52 525b94 949ad1 e4e2f5 3a1b47 8a3d82 e58bb0 1f5a5e 8fd6b4
+palette	-	Kitchen Ten	2a1d1b 8a5a3c e8c48c fff4da 7a1f28 d94f41 33502c 9dbb58 23506b 7fb9c4
+palette	-	Twelve Trades	17151f 4c4955 928e94 e9e4da 5a1f2a d4503e f6a65a 1f4a3a 6fae4d 1d3466 4b96cf f6dd72
+palette	-	Storybook	2b2230 7a6470 d9c6b2 fdf5e3 6b2a35 cf5f52 f7b28a 2c4d3f 84a859 2f4a78 7fb0cc f2cf63
+palette	-	Dockyard	12161c 353d47 65707b 9faab0 dfe4e0 4a2418 9e4d28 dd9348 16435a 3f93a3 8f2630 f0c04a
+palette	-	Potion Shop	150f1f 3f2c55 8d6aa8 e6d4ee 0f3b36 2f9a6f b8ef8a 5a1740 d9417d 6b3a16 e39a35 ffe99a
+palette	-	Prairie	241c18 58422e 91724b c7aa76 f3e3b5 2f3f22 6f8a35 c3cc62 26425c 7eb0c9 8f3525 e2793c
+palette	-	Candy Shelf	3a2140 8c5a94 f0c9dd b1305c ff8aa0 d97b2c ffd97a 2d8f7a a5ecc0 2f63b5 8bc6f5 fffaf2
+palette	-	Steam Works	14110f 382f29 66594d 9d8e7a d8cbb0 4d2412 a35a24 e6ab52 1d3d3b 5a8b7a 6d1f1b c4483a
+palette	-	Reef Twelve	08182a 113d5a 1e6e8b 4ea7b9 a5e6dc 5c1f45 d44d70 ffb08f 3e6b2f c1d65a e8a33c fff2c9
+palette	-	First Quest	15131a 61606c bcbbbc fbf9f2 43203a a63a45 f08a5a 5a3520 b27a3e f5d27a 173f3a 3f8f4a b7dc6a 1c2b63 3f7fc4 9ae0ea
+palette	-	Overworld	1c1a22 6d6b75 f3efe2 2b3d1e 4d6f2d 7ea141 bcd05c 43291c 95643a dfb878 17335c 3c84b5 a8dce0 8c2a34 e56a4b f7d766
+palette	-	Crypt	0d0c12 24212c 403b4b 665f6f 948d96 c9c2bd 2a1618 6e2a26 bf5a35 1b2b26 456449 98a860 3a2f1c 8f7540 e6cf8d 4d7f94
+palette	-	Metro	15131a 4b4a57 8f8f98 d3d2cf fbf9f2 132a4a 2563a8 63b7e8 6b1826 d83440 ff8d72 0f4a42 23a07a 8a5b10 f2b428 ffe98e
+palette	-	Faded Poster	2e2a2b 716a66 bdb3a3 efe6d2 6d3633 b9685a e3a98d 4d5a3c 93a06b 33505e 7299a0 8a6a35 cfae66 5a4763 a084a6 f8f3e6
+palette	-	Neon Sixteen	07060f 231b3f 5a4d8a c9c2f0 6a0f5a e0289a ff8fd0 0c3f6a 1f9bea 8ff0ff 0f5a3a 2fe08a d5ff9a a33a10 ff8a1f ffe45c
+palette	-	Jungle Temple	16150f 4d4a35 9a9268 e9e2b8 0f2d1e 275b2d 5a8b38 98ba4c d6e27a 4a2215 a5532a eaa550 123f4a 3c9c98 7a1f3a e0566a
+palette	-	Snow Fort	141c2e 32425f 5b7092 8ea6c4 bfd0e0 e6eef4 ffffff 3a2733 86574f d9a57f 5c1f2e c9414b 1f4a4a 5fa08a b88a3a f8e08c
+palette	-	Skin and Cloth	2a1512 5d3225 945a3e c4885f e8b588 fbdcb8 241f2b 5c5563 a9a1a6 efe8e2 5a1a2c b8374a 1f3a63 4d86b8 2d4f36 86a65c
+palette	-	Tavern	19100e 40261c 70442a a56e41 d7a267 f5d79c 2b2831 6f6a75 bdb7b5 6a1a1f c23f35 2a4030 6d8a4a 223a5a 6a99b5 ffefc8
+palette	-	Sunset Strip	100c24 28184b 4f246d 833183 bf3f84 eb5b73 fb8a64 ffb86a ffe090 fff6d0 0f2f4a 1f6f8a 6fd0c0 3a3448 8d8798 e8e2ea
+palette	-	Farmstead	211a17 5a4637 a08665 e4d3aa 314a22 6f9037 c6cf6a 5a2018 b0472c ee9a4e 1f3f5e 4f92b0 b9e0dc 6a3f6a c48aa8 fcf6e2
+palette	-	Clockwork	0f1114 282d34 4b545c 78838b aeb8bb e6ebe8 3a2010 75461c ae762e ddab51 f9dd8a 4a1414 a83a2a 0f3a40 2f8a8a 9ae0cc
+palette	-	Herbarium	1b1d17 4a4d3a 8c8c6a d6d3ae f7f4e0 1f3322 395632 5d7a42 8a9f52 4a2a3a 95506a dd9aa5 6a4a1f c08f3f 2f4a5c 7fa3ae
+palette	-	Comic Strip	101014 5d5d66 b5b5b8 ffffff 8f1420 e8322f ff8b7a 123a8a 2f7fe0 8fd0ff b86a00 ffc21f fff08a 1f6b2f 5fc04a f2b48a
+palette	-	Mushroom Cave	100d18 272038 473b5d 736187 a793b2 ddcbd8 3a1a20 8a3038 d9665a ffb99a 10302f 1f6a5f 5fc49a c8f7c4 8a6a2a e9cf6a
+palette	-	Coastal Town	1a2230 4a5a6a 97a6aa e6e8dc 14365a 2f7fa8 8fd3d9 5a2f22 b56a45 eeb383 3a5530 8fa85a c8a55a f7e6b0 8a2f3a e0655a
+palette	-	Sixteen Greys	000000 010101 080808 161616 262626 363636 484848 5a5a5a 6d6d6d 808080 949494 a9a9a9 bebebe d3d3d3 e9e9e9 ffffff
+palette	-	Expedition	15131a 3f3e4a 73727d aaa9ae dbdad6 fbf9f2 3a1a24 8a2f3a d75a4a f7a57a 4a2c1a 94602f d8a552 f8e39a 16302a 2f6b3f 7aa84a d3df80 131f45 2a5a9a 5aa5d0 b8e8e8 2f1a4a 8a4a9a
+palette	-	Botanist	191a16 46473b 7e7e68 bab99d f3f0d8 12261c 1f4330 33643e 4f8a45 83aa50 b4ca6d e2e79a 3f1a2e 8f3a5a d97a8a f9c9c0 4a3018 825c2e b68d4e e3c278 1a3a55 396e8b 6ca5b8 b0dcd8
+palette	-	Harbour Master	0e141c 283440 51616e 85959d bdc7c5 f0f2e8 0f2a4a 1b517d 3681a7 6ab5c7 b5e5dc 3f1c18 763424 ac5b35 d98c54 f5c388 24402c 46663b 6a8f4a 5a1f35 c2455a b08530 d3b059 f7dc80
+palette	-	Carnival	17111f 4f4560 a89cb0 fbf5f5 5a0f2a c0263f ff6a5a ffb9a0 8a3a00 f08a1a ffd84a fff6b0 0f3f2a 1a7a43 50b359 9ae86a 10285f 1d52a9 3686e0 5fc0ff 3f1468 7a2da7 b55fd8 eda0f5
+palette	-	Six Ramps	111111 383838 656565 959595 c9c9c9 ffffff 330e16 6e1c27 b02a37 d86762 ff9f8f 3a2408 765014 b8801f dab259 fbe58c 0c2a18 1d5a2f 2f8f48 77be6d b9ee95 0c1f42 1b457e 2a6fc0 67a6de a5defa 2a1040 582678 8a3fb5 bb79d3 efb0f0
+palette	-	Wayfarer	15131a 3f3e4a 73727d aaa9ae dbdad6 fbf9f2 351a20 7a2a30 c24a40 ee8a62 fbcf9f 2f1f18 6a4428 a87640 e0b468 faeab0 12261f 28563a 55904a a5c45a e6ec9f 10203f 1f4a80 3a86b8 80cbd8 d5f3ea 24163f 5a3488 a068b8 e6aed0 3f2a30 8a5f5a
+palette	-	Citadel	0f1015 292b32 494c54 6f7279 9a9c9e c3c4c0 e5e4dc fbfaf2 2a1a15 543324 825637 b08052 d9ae77 f5dfad 3a1016 791e24 b33931 e26743 f8a45f 142a20 294d31 4e7540 80a04a 121f3f 254782 497eb9 82b8de c8e8f0 5a3a10 9d6e20 d3a641 f9df70
+palette	-	Daydream	2f2a45 5e587c 918ab0 c4bedb f3effa 6a2f5a aa4f81 da7aa2 f8abc0 ffdce0 8f4a2f cf794b f3a96f ffd19a fff0c8 1f5a58 3b8e7d 70be9d ace3ba e5f8d8 27488f 3d6bb3 5590d8 7ab0e7 a0d0f5 55348f 825cba ad88dc d5b8f2 c9a030 e1c35a f8e680
+palette	-	Wilderness	16130f 3a3329 685c4b 9c8d73 cdbe9e f3e9cc 14210f 263c18 3f5a21 5f7d2c 889f40 b3bf60 dfdc8a 2f1a10 5b3219 8a5126 b9793a e2a758 0f2830 1b4954 34727a 62a1a1 a8d4c4 4a1c1c 803026 b24f34 de7a48 3a3050 64567f 9181a8 c0b0c8 fffbe8
+palette	-	Grand Tour	0c0c10 28282c 46474a 68686b 8b8b8e b0b0b2 d7d7d8 ffffff 2a0c14 561722 85232f b2363a d6564d ef8069 fbab92 ffd6c0 2a150a 532d14 7f481f aa692d ce8c44 e8b262 f6d290 fdf0c0 2f2a08 645812 99891f c8b833 e5da6d faf5a8 0c2214 194a29 2f743c 4fa04a 8bc55f bfe385 ecf8b8 0a2028 13434d 1d6973 2f9295 60bab2 98e2cc
+palette	-	Studio Forty-Eight	0f1014 2a2b2e 48494b 68696a 8a8b8b aeafad d4d4d0 fafaf5 2c0f18 621c2b 9a2e3d cc4b4b ec7e70 ffb8a0 301a0e 5b3318 8a4f22 b07133 d89445 ebbb74 fce2a0 142410 29461c 3f6a28 668c34 8fb040 b9ce6d e5ec98 0a2424 174d47 2b796b 50a88e 8dd0b1 d0f4d4 0c1a3c 173669 23549a 3d7abb 5aa2dc 92c7ec c8ecfa 200e3a 43236b 6a3aa0 905db8 b880d0 d6a7e0 f5cfee
+palette	-	Sixty-Four	08080c 1d1d21 343439 4e4e51 68696c 858587 a2a2a4 c0c0c1 dfdfe0 ffffff 28090f 50121b 7c1a28 a32a31 cc3a3a e15f51 f58068 fcaa92 ffd2bc 28120a 4e2812 78401a 9c5d25 c27c30 d99b49 f0ba62 f7d592 fdf0be 26240a 494813 70701c 93932a b8b838 d5d470 f2f0a0 0a200e 14411f 23652f 3e893a 65ac49 94cc5b bfe485 e8f8b4 08201f 114542 1d6c68 31968c 65bead a0e6cc 0a1636 142f63 204d91 3271b8 5197d7 7abeeb abdbf6 dcf4fc 1c0c34 40236d 6a409d 9860c0 c58bd6 e6b4e7 fadcf4
+palette	-	Portrait Sixty-Four	1c0e0c 331a15 4b281e 633728 7c4934 955b40 aa6f4e bf845d d3996e e0ac81 edc094 f5d1ab fadfc4 ffeedd 2a1420 4b2431 6e3444 8d4957 ab606c c77981 dc9498 f0b0b0 121016 28252d 403d47 5a5662 74707a 908c93 aca8ac c5c1c3 dedbda f8f6f2 1a1008 311f0f 492f16 63421e 80592a 9e7238 b88d4d d0aa66 e8c880 0f1c2f 1c3553 2a517a 43709a 6291b6 85b1ce adcddf d5eaf0 121f14 243923 385633 557445 77935a 9ab173 bccc95 dfe8b8 300c14 50131c 731a24 98202c b23636 cd4b41 e8604c
+palette	-	Terrain Sixty-Four	08142a 0d2340 113358 16466f 1d5c82 267496 398da7 56a7b6 71c1c4 95d4d1 b9e4dc dcf4e8 101c0c 192b12 233b18 2c4c1e 3a5c25 496b2b 587c31 6a8b38 7d9841 91a649 a5b456 b8c26c ccd182 e0e098 1c100a 2c1b11 3e2718 503420 63432a 765235 8a6240 9d754e b0885d c49c6c d3b181 e1c696 f0dcac 141416 27272a 3c3c3f 525255 68686b 808081 989897 b0b0ae cacac6 ddddda eeeeec ffffff 3a1408 5c210f 802f16 a14522 c25f31 dd7c45 eb9e5e f8c078 241830 3f2d4f 5c4470 7d658f a088b0
+palette	-	Web Safe	000000 000033 000066 000099 0000cc 0000ff 003300 003333 003366 003399 0033cc 0033ff 006600 006633 006666 006699 0066cc 0066ff 009900 009933 009966 009999 0099cc 0099ff 00cc00 00cc33 00cc66 00cc99 00cccc 00ccff 00ff00 00ff33 00ff66 00ff99 00ffcc 00ffff 330000 330033 330066 330099 3300cc 3300ff 333300 333333 333366 333399 3333cc 3333ff 336600 336633 336666 336699 3366cc 3366ff 339900 339933 339966 339999 3399cc 3399ff 33cc00 33cc33 33cc66 33cc99 33cccc 33ccff 33ff00 33ff33 33ff66 33ff99 33ffcc 33ffff 660000 660033 660066 660099 6600cc 6600ff 663300 663333 663366 663399 6633cc 6633ff 666600 666633 666666 666699 6666cc 6666ff 669900 669933 669966 669999 6699cc 6699ff 66cc00 66cc33 66cc66 66cc99 66cccc 66ccff 66ff00 66ff33 66ff66 66ff99 66ffcc 66ffff 990000 990033 990066 990099 9900cc 9900ff 993300 993333 993366 993399 9933cc 9933ff 996600 996633 996666 996699 9966cc 9966ff 999900 999933 999966 999999 9999cc 9999ff 99cc00 99cc33 99cc66 99cc99 99cccc 99ccff 99ff00 99ff33 99ff66 99ff99 99ffcc 99ffff cc0000 cc0033 cc0066 cc0099 cc00cc cc00ff cc3300 cc3333 cc3366 cc3399 cc33cc cc33ff cc6600 cc6633 cc6666 cc6699 cc66cc cc66ff cc9900 cc9933 cc9966 cc9999 cc99cc cc99ff cccc00 cccc33 cccc66 cccc99 cccccc ccccff ccff00 ccff33 ccff66 ccff99 ccffcc ccffff ff0000 ff0033 ff0066 ff0099 ff00cc ff00ff ff3300 ff3333 ff3366 ff3399 ff33cc ff33ff ff6600 ff6633 ff6666 ff6699 ff66cc ff66ff ff9900 ff9933 ff9966 ff9999 ff99cc ff99ff ffcc00 ffcc33 ffcc66 ffcc99 ffcccc ffccff ffff00 ffff33 ffff66 ffff99 ffffcc ffffff
+palette	nes	NES Forest	000000 005000 9dcd00 ebdf99
+palette	nes	NES Cavern	000000 003370 7f9cff ffffff
+palette	nes	NES Castle	000000 5f1500 f59241 fbd2b1
+palette	nes	NES Twilight	000000 4f008c af1d9d ffc8d3
+palette	nes	NES Adventure	000000 666666 b6b6b6 ffffff 6c0217 f59241 005000 009112 d6eb94 071c9a 7f9cff bae3ff
+palette	atari2600	Atari 2600 Canyon	441f00 a76243 cda857 ffdf8e
+palette	atari2600	Atari 2600 Ocean	003251 355aab 6b90e1 adf1ff
+palette	atari2600	Atari 2600 Arcade	050505 8b4728 e8c372 69b13f 6865d9 f2f2f2
+palette	mastersystem	Master System Coast	000000 555555 aaaaaa ffffff 550000 aa5500 ffaa55 ffffaa 005500 55aa00 aaff55 000055 0055aa 55aaff aaffff ff5555
+palette	mastersystem	Master System Night	000000 000055 0000aa 5555ff 550055 aa00aa ff55ff ffaaff 005555 00aaaa 55ffff ffffff 555555 aaaaaa ff5500 ffff55
+palette	gbc	Game Boy Color Garden	102919 3a733a 94bd52 f7f7c5
+palette	gbc	Game Boy Color Brick	291010 944229 e69c63 f7efd6
+palette	gbc	Game Boy Color Lake	10193a 3a63a5 84bdde eff7f7
+palette	snes	SNES Village	191019 5a525a a59c9c f7f7ef 421919 a54231 ef9463 193a19 4a943a add663 19295a 3a7bbd 94d6ef 5a3110 bd8c3a f7de84
+palette	snes	SNES Hero	100810 633121 b56b42 efad8c ffdebd 21194a 3a4aa5 7b9cef 731021 ce3131 f78c63 4a4a5a 9494a5 efeff7 ad7b19 f7d65a
+palette	snes	SNES Dungeon	080810 212131 424252 636373 94949c c5c5bd 3a1910 7b4221 bd8442 103129 316b52 73a573 521931 a5314a d69c31 f7ef9c
+palette	snes	SNES Sky	102152 194a8c 317bbd 52a5de 8cceef c5e6f7 f7f7f7 5a2963 944a84 ce7b9c f7adad f7debd 214a31 639c4a c5de73 080810
+palette	gba	Game Boy Advance Bright	312942 7b739c c5bdde ffffff 9c294a f76b63 ffbd9c bd7b19 f7ce4a 217b52 6bce6b cef79c 295ab5 63adf7 bdefff 101019
+palette	gba	Game Boy Advance Dusk	191931 313a5a 636384 9494b5 cec5d6 522142 94425a ce7373 f7ad8c ffdead 19525a 429c94 a5e6bd 7b5219 dead52 f7f7ef
+palette	megadrive	Mega Drive Speedway	000000 494949 929292 ffffff 490000 b62400 ff9224 002449 0049b6 49b6ff 004900 24b600 b6ff49 6d4900 dbb600 ffff92
+palette	megadrive	Mega Drive Ruins	240024 494949 929292 dbdbb6 492400 926d24 dbb66d 002400 246d24 92b649 002449 246d92 92dbdb 6d0024 db4949 ffb692
+palette	gamegear	Game Gear Sunrise	110022 332244 774477 bb7788 eeaaaa ffeecc 113355 2277aa 77ccdd 224411 669933 ccdd66 aa4411 ffaa33 000000 ffffff
+palette	pcengine	PC Engine Festival	000000 494949 b6b6b6 ffffff 6d0024 db2449 ff9292 924900 ffb624 ffff92 006d49 49db6d 00246d 246ddb 92dbff b649b6
+palette	amiga	Amiga Workbench	0055aa ffffff 000022 ff8800
+palette	amiga	Amiga Copper	110011 330022 551133 882244 bb4444 dd6633 ff9944 ffcc66 ffeeaa 001133 003355 115588 3377aa 55aacc 88ddee 112211 224422 447733 779944 aacc66 ddee99 222233 444455 777788 9999aa cccccc eeeeee 552277 774499 aa66bb 885533 ddaa77
+palette	atarist	Atari ST Harbour	000000 494949 929292 dbdbdb ffffff 002449 246d92 6db6db 492424 b66d49 ffb692 244900 6d9249 922424 ff6d49 ffdb6d
+palette	c64	Commodore 64 Dusk	000000 352879 6c5eb5 70a4b2
+palette	c64	Commodore 64 Autumn	000000 433900 6f4f25 68372b 9a6759 b8c76f
+palette	spectrum	ZX Spectrum Bright	000000 0000ff ff0000 ff00ff 00ff00 00ffff ffff00 ffffff
+palette	cga	CGA Cyan and Magenta	000000 55ffff ff55ff ffffff
+palette	cga	CGA Green and Red	000000 55ff55 ff5555 ffff55
+palette	cga	CGA Cyan and Red	000000 55ffff ff5555 ffffff
+palette	apple2	Apple II Hi-Res	000000 ffffff 1bcb01 e434fe e46501 1b9afe
+palette	vga	VGA Default	000000 0000aa 00aa00 00aaaa aa0000 aa00aa aa5500 aaaaaa 555555 5555ff 55ff55 55ffff ff5555 ff55ff ffff55 ffffff 141414 202020 2d2d2d 393939 454545 515151 616161 717171 828282 929292 a2a2a2 b6b6b6 cacaca e3e3e3 0000ff 4100ff 7d00ff be00ff ff00ff ff00be ff007d ff0041 ff0000 ff4100 ff7d00 ffbe00 ffff00 beff00 7dff00 41ff00 00ff00 00ff41 00ff7d 00ffbe 00ffff 00beff 007dff 0041ff 7d7dff 9e7dff be7dff df7dff ff7dff ff7ddf ff7dbe ff7d9e ff7d7d ff9e7d ffbe7d ffdf7d ffff7d dfff7d beff7d 9eff7d 7dff7d 7dff9e 7dffbe 7dffdf 7dffff 7ddfff 7dbeff 7d9eff b6b6ff c6b6ff dbb6ff ebb6ff ffb6ff ffb6eb ffb6db ffb6c6 ffb6b6 ffc6b6 ffdbb6 ffebb6 ffffb6 ebffb6 dbffb6 c6ffb6 b6ffb6 b6ffc6 b6ffdb b6ffeb b6ffff b6ebff b6dbff b6c6ff 000071 1c0071 390071 550071 710071 710055 710039 71001c 710000 711c00 713900 715500 717100 557100 397100 1c7100 007100 00711c 007139 007155 007171 005571 003971 001c71 393971 453971 553971 613971 713971 713961 713955 713945 713939 714539 715539 716139 717139 617139 557139 457139 397139 397145 397155 397161 397171 396171 395571 394571 515171 595171 615171 695171 715171 715169 715161 715159 715151 715951 716151 716951 717151 697151 617151 597151 517151 517159 517161 517169 517171 516971 516171 515971 000041 100041 200041 310041 410041 410031 410020 410010 410000 411000 412000 413100 414100 314100 204100 104100 004100 004110 004120 004131 004141 003141 002041 001041 202041 282041 312041 392041 412041 412039 412031 412028 412020 412820 413120 413920 414120 394120 314120 284120 204120 204128 204131 204139 204141 203941 203141 202841 2d2d41 312d41 352d41 3d2d41 412d41 412d3d 412d35 412d31 412d2d 41312d 41352d 413d2d 41412d 3d412d 35412d 31412d 2d412d 2d4131 2d4135 2d413d 2d4141 2d3d41 2d3541 2d3141

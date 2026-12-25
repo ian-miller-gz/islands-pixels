@@ -1,0 +1,49 @@
+style ink color=#3b2a1eff
+style muted color=#745841ff
+style refused color=#a8261cff
+style clear color=#00000000 border=0
+style sheet color=#fbf6eaff edge=#d9c9a8ff border=0.5
+style menu style=sheet
+style box color=#f8f1e3ff edge=#d9c9a8ff border=0.5
+style palette color=#f9f2e3ff edge=#c9a97aff border=0.5
+style place color=#f4eee1ff edge=#3b2a1eff border=0 hover=#fbf7efff press=#ebbe7bff
+style entry color=#00000000 edge=#3b2a1eff border=0 hover=#f5ecdaff press=#ebbe7bff
+style idle color=#00000000 edge=#3b2a1e80 border=0 hover=#00000000 press=#00000000
+style door style=entry edge=#d76900ff
+style selected color=#ffcf8eff edge=#3b2a1eff border=1 hover=#ffcf8eff press=#ebbe7bff
+style hand style=selected edge=#d76900ff border=2
+style mark style=selected border=0
+style accent color=#d76900ff border=0
+style progress style=accent edge=#3b2a1e30
+style outline color=#00000000 edge=#d76900ff border=1
+style call color=#d9822bff edge=#3b2a1eff border=0 hover=#e08f3dff press=#e79a48ff
+style paper color=#fffcf6ff edge=#3b2a1eff border=0.5 hover=#ffcf8eff press=#ebbe7bff
+style paper.idle style=paper edge=#3b2a1e80 hover=#fffcf6ff press=#fffcf6ff
+style slider style=paper hover=#fffcf6ff press=#e0984aff
+style slider.idle style=paper.idle
+style divider color=#8a6d55ff edge=#8a6d55ff border=0 hover=#8a6d55ff press=#8a6d55ff
+style hairline color=#8a6d55ff border=0
+style surround color=#777777ff border=0
+style canvas color=#00000000 edge=#00000000 border=0 hover=#00000000
+style canvas.light color=#ccccccff border=0
+style canvas.dark color=#b4b4b4ff border=0
+style dark color=#000000ff border=0
+style light color=#ffffffff border=0
+style dim color=#00000080 border=0
+style handle color=#ffffffff edge=#000000ff border=1
+style outline.dark color=#000000c0 border=0
+style outline.light color=#ffffffe0 border=0
+style ants.dark color=#000000ff border=0
+style ants.light color=#ffffffff border=0
+style row color=#00000000 edge=#3b2a1eff border=0 hover=#3b2a1e18 press=#3b2a1e30
+style layer.on color=#3b2a1eff
+style layer.off color=#3b2a1e60
+style layer.lit color=#a8261c60 edge=#a8261cff border=1 hover=#a8261c60 press=#a8261c60
+style layer.name color=#3b2a1eff
+style layer.hidden color=#3b2a1e80
+style layer.carried color=#3b2a1e66
+style drop style=accent
+style swatch color=#00000000 edge=#000000ff border=0 hover=#ffffffff press=#ffffffff
+style swatch.ring color=#00000000 edge=#000000ff border=2
+style ring color=#00000000 edge=#000000ff border=1
+style ring.light color=#00000000 edge=#ffffffff border=1

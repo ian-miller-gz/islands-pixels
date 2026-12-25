@@ -1,0 +1,37 @@
+style=styles.gui
+
+panel sized.window style=clear x=0 y=0 w=208 h=258
+  label sized.width.name style=muted size=13 x=12 y=36 w=88 h=16
+  dial sized.width style=paper size=14 pad=6 x=12 y=54 w=88 h=26 least=1 most=4096 resting=64
+  label sized.height.name style=muted size=13 x=108 y=36 w=88 h=16
+  dial sized.height style=paper size=14 pad=6 x=108 y=54 w=88 h=26 least=1 most=4096 resting=64
+  label sized.left.name style=muted size=13 x=12 y=88 w=88 h=16
+  dial sized.left style=paper size=14 pad=6 x=12 y=106 w=88 h=26 least=-4095 most=4095 resting=0
+  label sized.top.name style=muted size=13 x=108 y=88 w=88 h=16
+  dial sized.top style=paper size=14 pad=6 x=108 y=106 w=88 h=26 least=-4095 most=4095 resting=0
+  button sized.place.0 style=place size=14 x=12 y=142 w=24 h=24 text="↖"
+  label sized.place.0.hint visible=false
+  button sized.place.1 style=place size=14 x=37 y=142 w=24 h=24 text="↑"
+  label sized.place.1.hint visible=false
+  button sized.place.2 style=place size=14 x=62 y=142 w=24 h=24 text="↗"
+  label sized.place.2.hint visible=false
+  button sized.place.3 style=place size=14 x=12 y=167 w=24 h=24 text="←"
+  label sized.place.3.hint visible=false
+  button sized.place.4 style=place size=14 x=37 y=167 w=24 h=24 text="•"
+  label sized.place.4.hint visible=false
+  button sized.place.5 style=place size=14 x=62 y=167 w=24 h=24 text="→"
+  label sized.place.5.hint visible=false
+  button sized.place.6 style=place size=14 x=12 y=192 w=24 h=24 text="↙"
+  label sized.place.6.hint visible=false
+  button sized.place.7 style=place size=14 x=37 y=192 w=24 h=24 text="↓"
+  label sized.place.7.hint visible=false
+  button sized.place.8 style=place size=14 x=62 y=192 w=24 h=24 text="↘"
+  label sized.place.8.hint visible=false
+  button sized.selection style=place size=14 x=96 y=142 w=100 h=28
+  label sized.selection.hint visible=false
+  button sized.content style=place size=14 x=96 y=174 w=100 h=28
+  label sized.content.hint visible=false
+  button sized.apply style=call size=14 x=116 y=218 w=80 h=28
+  label sized.apply.hint visible=false
+panel tip style=clear visible=false z=19 anchor=northwest x=0 y=0 w=280 h=24
+  label tip.label style=clear size=14 x=8 y=4 w=264 h=16 wrap=60

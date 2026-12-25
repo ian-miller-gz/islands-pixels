@@ -1,0 +1,34 @@
+style=styles.gui
+
+panel layers.panel style=clear x=8 y=76 w=224 h=492
+  label layers.opacity.name style=ink size=13 x=4 y=8 w=56 h=16
+  dial layers.opacity.bar style=slider size=14 x=60 y=8 w=118 h=16 graphic=bar steps=100 least=0 most=100
+  label layers.opacity.bar.hint visible=false
+  dial layers.opacity style=paper size=14 pad=4 x=184 y=4 w=36 h=24 least=0 most=100 steps=100 resting=100
+  label layers.opacity.hint visible=false
+  label layers.blend.name style=ink size=13 x=4 y=36 w=56 h=16
+  button layers.blend style=paper size=14 x=60 y=32 w=160 h=24
+  label layers.blend.hint visible=false
+  list layers.rows style=clear anchor=stretch x=2 y=60 w=2 h=40 pitch=34 pad=2 plain=row pattern=layer yield=true
+  panel layers.naming style=clear visible=false z=11 clip=true anchor=stretch x=2 y=60 w=2 h=40
+    field layers.name style=paper size=14 pad=4 x=82 y=5 w=114 h=24
+  panel layers.drop style=drop visible=false z=5 x=2 y=60 w=220 h=2
+  button layers.add style=paper size=14 anchor=southwest x=4 y=-6 w=52 h=28
+  label layers.add.hint visible=false
+  button layers.duplicate style=paper size=14 anchor=southwest x=60 y=-6 w=92 h=28
+  label layers.duplicate.hint visible=false
+  button layers.merge style=paper size=14 anchor=southwest x=156 y=-6 w=64 h=28
+  label layers.merge.hint visible=false
+panel layer style=clear visible=false
+  button layer.eye style=entry x=0 y=0 w=24 h=34
+    image layer.eye.mark style=ink frame=mark.eye:0,0 x=4 y=9 w=16 h=16
+    label layer.eye.hint visible=false
+  button layer.lock style=entry x=24 y=0 w=22 h=34
+    image layer.lock.mark style=ink frame=mark.open:0,0 x=3 y=9 w=16 h=16
+    label layer.lock.hint visible=false
+  panel layer.aimed style=selected visible=false x=82 y=3 w=116 h=28
+  label layer.name style=ink size=14 x=86 y=9 w=112 h=16
+  button layer.cross style=entry size=12 x=198 y=0 w=22 h=34 text="✕"
+    label layer.cross.hint visible=false
+panel tip style=clear visible=false z=19 anchor=northwest x=0 y=0 w=280 h=24
+  label tip.label style=clear size=14 x=8 y=4 w=264 h=16 wrap=60

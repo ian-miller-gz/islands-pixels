@@ -1,0 +1,33 @@
+style=styles.gui
+
+panel settings.ask style=clear x=0 y=0 w=460 h=380
+  button settings.theme.tab style=place size=14 visible=false x=10 y=32 w=88 h=28
+  button settings.canvas.tab style=place size=14 visible=false x=102 y=32 w=88 h=28
+  button settings.shortcuts.tab style=place size=14 visible=false x=194 y=32 w=88 h=28
+  panel settings.theme style=clear visible=false x=0 y=0 w=460 h=380
+    button settings.follow style=place size=14 x=10 y=90 w=216 h=26
+    label settings.follow.hint visible=false
+    button settings.own style=place size=14 x=234 y=90 w=216 h=26
+    label settings.own.hint visible=false
+    button settings.light style=place size=14 x=10 y=144 w=216 h=26
+    button settings.dark style=place size=14 x=234 y=144 w=216 h=26
+  panel settings.canvas style=clear visible=false x=0 y=0 w=460 h=380
+    dial settings.wheel style=paper size=14 pad=4 x=10 y=72 w=22 h=22 graphic=true steps=1 least=0 most=1 value=0
+    label settings.wheel.name style=ink size=14 x=40 y=75 w=200 h=16
+    label settings.wheel.hint visible=false
+    dial settings.outline style=paper size=14 pad=4 x=10 y=104 w=22 h=22 graphic=true steps=1 least=0 most=1 value=1
+    label settings.outline.name style=ink size=14 x=40 y=107 w=200 h=16
+    label settings.outline.hint visible=false
+  panel settings.shortcuts style=clear visible=false x=0 y=0 w=460 h=380
+    dial keys.plain style=paper size=14 pad=4 x=10 y=69 w=22 h=22 graphic=true steps=1 least=0 most=1 value=1
+    label keys.plain.name style=ink size=14 x=40 y=72 w=200 h=16
+    label keys.plain.hint visible=false
+    list keys.rows style=idle x=10 y=98 w=440 h=242 pitch=24 pad=0 plain=idle pattern=chord
+  button settings.reset style=idle size=14 x=10 y=344 w=88 h=26
+  label settings.reset.hint visible=false
+panel chord style=clear visible=false
+  label chord.area style=ink size=13 x=4 y=4 w=56 h=16
+  label chord.act style=ink size=13 x=66 y=4 w=218 h=16
+  label chord.keys style=ink size=13 x=288 y=4 w=144 h=16
+panel tip style=clear visible=false z=19 anchor=northwest x=0 y=0 w=280 h=24
+  label tip.label style=clear size=14 x=8 y=4 w=264 h=16 wrap=60

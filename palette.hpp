@@ -1,0 +1,15 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+#pragma once
+#include "palette/palette.hpp"
+#include "palette/palette.light.hpp"
+#include "palette/palette.oklab.hpp"
+#include "palette/palette.oklab.lanes.hpp"
+#include "palette/palette.bayer.hpp"
+#include "palette/palette.change.hpp"
+#include "palette/palette.hex.hpp"
+#include "palette/palette.hsv.hpp"
+#include "palette/palette.names.hpp"
+#include "palette/palette.machine.hpp"
+#include "palette/palette.library.hpp"
+#include "palette/palette.gpl.hpp"
+#include "palette/palette.file.hpp"

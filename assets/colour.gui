@@ -1,0 +1,49 @@
+style=styles.gui
+
+panel colour.window style=clear x=0 y=0 w=224 h=264
+  graph colour.square style=canvas x=8 y=32 w=208 h=100 clip=true roam=false
+    panel colour.hue style=dark x=0 y=0 w=208 h=100
+    image colour.white frame=colour.fade:0,0 x=0 y=0 w=208 h=100
+    image colour.black frame=colour.shade:0,0 x=0 y=0 w=208 h=100
+    panel colour.ring style=ring x=0 y=0 w=9 h=9
+      panel colour.ring.light style=ring.light x=1 y=1 w=7 h=7
+  graph colour.hues style=canvas x=8 y=136 w=208 h=20 clip=true roam=false
+    image colour.hues.ink frame=colour.round:0,0 x=0 y=0 w=208 h=20
+    panel colour.hues.mark style=ring x=0 y=0 w=7 h=20
+      panel colour.hues.light style=ring.light x=1 y=1 w=5 h=18
+  graph colour.alphas style=canvas x=8 y=160 w=208 h=20 clip=true roam=false
+    image colour.alphas.clear frame=colour.checker:0,0 x=0 y=0 w=208 h=20
+    image colour.alphas.ink frame=colour.growth:0,0 x=0 y=0 w=208 h=20
+    panel colour.alphas.mark style=ring x=0 y=0 w=7 h=20
+      panel colour.alphas.light style=ring.light x=1 y=1 w=5 h=18
+  field colour.name style=paper size=14 pad=4 visible=false x=8 y=160 w=208 h=20
+  label colour.name.hint visible=false
+  button colour.old style=paper x=8 y=185 w=40 h=22
+    image colour.old.clear frame=colour.sample:0,0 x=2 y=2 w=38 h=18
+    panel colour.old.ink style=dark x=2 y=2 w=38 h=18
+  label colour.old.hint visible=false
+  panel colour.new style=paper.idle x=48 y=185 w=40 h=22
+    image colour.new.clear frame=colour.sample:0,0 x=0 y=2 w=38 h=18
+    panel colour.new.ink style=dark x=0 y=2 w=38 h=18
+  field colour.hex style=paper size=14 pad=4 x=96 y=185 w=120 h=22
+  label colour.hex.hint visible=false
+  label colour.h.name style=ink size=14 x=8 y=215 w=12 h=16
+  dial colour.h style=paper size=14 pad=4 x=22 y=211 w=34 h=22 least=0 most=359 steps=359 resting=0
+  label colour.s.name style=ink size=14 x=60 y=215 w=12 h=16
+  dial colour.s style=paper size=14 pad=4 x=74 y=211 w=34 h=22 least=0 most=100 steps=100 resting=0
+  label colour.v.name style=ink size=14 x=112 y=215 w=12 h=16
+  dial colour.v style=paper size=14 pad=4 x=126 y=211 w=34 h=22 least=0 most=100 steps=100 resting=0
+  label colour.r.name style=ink size=14 x=8 y=240 w=12 h=16
+  dial colour.r style=paper size=14 pad=4 x=22 y=236 w=34 h=22 least=0 most=255 steps=255 resting=0
+  label colour.g.name style=ink size=14 x=60 y=240 w=12 h=16
+  dial colour.g style=paper size=14 pad=4 x=74 y=236 w=34 h=22 least=0 most=255 steps=255 resting=0
+  label colour.b.name style=ink size=14 x=112 y=240 w=12 h=16
+  dial colour.b style=paper size=14 pad=4 x=126 y=236 w=34 h=22 least=0 most=255 steps=255 resting=0
+  label colour.a.name style=ink size=14 x=164 y=240 w=12 h=16
+  dial colour.a style=paper size=14 pad=4 x=178 y=236 w=34 h=22 least=0 most=255 steps=255 resting=0
+  dial recolour.on style=paper size=14 pad=4 visible=false x=8 y=264 w=24 h=22 graphic=true steps=1 least=0 most=1
+  label recolour.on.name style=ink size=14 visible=false x=38 y=267 w=66 h=16
+  label recolour.on.hint visible=false
+  label recolour.count style=muted size=12 visible=false x=104 y=268 w=116 h=16
+panel tip style=clear visible=false z=19 anchor=northwest x=0 y=0 w=280 h=24
+  label tip.label style=clear size=14 x=8 y=4 w=264 h=16 wrap=60

@@ -1,0 +1,7 @@
+style=styles.gui
+
+panel keep.window style=clear x=0 y=0 w=232 h=102
+  field keep.name style=paper size=14 pad=4 x=8 y=36 w=216 h=24
+  button keep.save style=call size=14 x=136 y=68 w=88 h=26
+panel tip style=clear visible=false z=19 anchor=northwest x=0 y=0 w=280 h=24
+  label tip.label style=clear size=14 x=8 y=4 w=264 h=16 wrap=60

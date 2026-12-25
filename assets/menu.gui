@@ -1,0 +1,11 @@
+style=styles.gui
+
+panel menu.plate style=menu x=0 y=0 w=176 h=38
+  list menu.rows style=clear x=0 y=6 w=176 h=27 pitch=26 quick=true pattern=menu.row
+panel menu.row style=clear visible=false
+  label menu.row.tick style=ink size=14 x=12 y=5 w=16 h=16 text="✓"
+  label menu.row.name style=ink size=14 x=12 y=5 w=400 h=16
+  label menu.row.key style=muted size=13 anchor=northeast x=-12 y=5 w=0 h=16
+  panel menu.row.rule style=hairline anchor=left|right x=0 y=0 w=0 h=0.5
+panel tip style=clear visible=false z=19 anchor=northwest x=0 y=0 w=280 h=24
+  label tip.label style=clear size=14 x=8 y=4 w=264 h=16 wrap=60

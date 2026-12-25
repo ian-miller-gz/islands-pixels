@@ -1,0 +1,87 @@
+style=styles.gui
+
+panel region style=clear x=0 y=0 w=784 h=724
+  panel region.body style=clear anchor=stretch x=0 y=28 w=0 h=0
+    graph canvas.board style=canvas anchor=stretch x=0 y=0 w=0 h=0 clip=true roam=false yield=true
+      panel sized.dim.0 style=dim visible=false x=0 y=0 w=1 h=1
+      panel sized.dim.1 style=dim visible=false x=0 y=0 w=1 h=1
+      panel sized.dim.2 style=dim visible=false x=0 y=0 w=1 h=1
+      panel sized.dim.3 style=dim visible=false x=0 y=0 w=1 h=1
+      panel sized.line.0 style=dark visible=false x=0 y=0 w=1 h=1
+      panel sized.line.1 style=dark visible=false x=0 y=0 w=1 h=1
+      panel sized.line.2 style=dark visible=false x=0 y=0 w=1 h=1
+      panel sized.line.3 style=dark visible=false x=0 y=0 w=1 h=1
+      panel sized.line.4 style=light visible=false x=0 y=0 w=1 h=1
+      panel sized.line.5 style=light visible=false x=0 y=0 w=1 h=1
+      panel sized.line.6 style=light visible=false x=0 y=0 w=1 h=1
+      panel sized.line.7 style=light visible=false x=0 y=0 w=1 h=1
+      panel sized.handle.0 style=handle visible=false x=0 y=0 w=1 h=1
+      panel sized.handle.1 style=handle visible=false x=0 y=0 w=1 h=1
+      panel sized.handle.2 style=handle visible=false x=0 y=0 w=1 h=1
+      panel sized.handle.3 style=handle visible=false x=0 y=0 w=1 h=1
+      panel sized.handle.4 style=handle visible=false x=0 y=0 w=1 h=1
+      panel sized.handle.5 style=handle visible=false x=0 y=0 w=1 h=1
+      panel sized.handle.6 style=handle visible=false x=0 y=0 w=1 h=1
+      panel sized.handle.7 style=handle visible=false x=0 y=0 w=1 h=1
+      stroke guide.dark style=dark visible=false x=0 y=0 to=0,0
+      stroke guide.light style=light visible=false x=0 y=0 to=0,0
+      panel guide.from style=handle visible=false x=0 y=0 w=1 h=1
+      panel guide.to style=handle visible=false x=0 y=0 w=1 h=1
+      panel outline style=clear visible=false x=0 y=0 w=1 h=1
+        panel outline.ink style=clear visible=false x=0 y=0 w=1 h=1
+    graph preview.board style=canvas visible=false anchor=stretch x=0 y=0 w=0 h=0 clip=true roam=false yield=true
+      panel preview.window.0 style=dark visible=false x=0 y=0 w=1 h=1
+      panel preview.window.1 style=dark visible=false x=0 y=0 w=1 h=1
+      panel preview.window.2 style=dark visible=false x=0 y=0 w=1 h=1
+      panel preview.window.3 style=dark visible=false x=0 y=0 w=1 h=1
+      panel preview.window.4 style=light visible=false x=0 y=0 w=1 h=1
+      panel preview.window.5 style=light visible=false x=0 y=0 w=1 h=1
+      panel preview.window.6 style=light visible=false x=0 y=0 w=1 h=1
+      panel preview.window.7 style=light visible=false x=0 y=0 w=1 h=1
+  panel region.head style=sheet anchor=left|right x=0 y=0 w=0 h=28
+    button region.tab.0 style=entry visible=false x=4 y=2 w=160 h=24
+      label region.name.0 style=ink size=14 x=8 y=4 w=128 h=16
+      button region.cross.0 style=entry size=12 x=140 y=2 w=20 h=20 text="✕"
+    button region.tab.1 style=entry visible=false x=4 y=2 w=160 h=24
+      label region.name.1 style=ink size=14 x=8 y=4 w=128 h=16
+      button region.cross.1 style=entry size=12 x=140 y=2 w=20 h=20 text="✕"
+    button region.tab.2 style=entry visible=false x=4 y=2 w=160 h=24
+      label region.name.2 style=ink size=14 x=8 y=4 w=128 h=16
+      button region.cross.2 style=entry size=12 x=140 y=2 w=20 h=20 text="✕"
+    button region.tab.3 style=entry visible=false x=4 y=2 w=160 h=24
+      label region.name.3 style=ink size=14 x=8 y=4 w=128 h=16
+      button region.cross.3 style=entry size=12 x=140 y=2 w=20 h=20 text="✕"
+    button region.tab.4 style=entry visible=false x=4 y=2 w=160 h=24
+      label region.name.4 style=ink size=14 x=8 y=4 w=128 h=16
+      button region.cross.4 style=entry size=12 x=140 y=2 w=20 h=20 text="✕"
+    button region.tab.5 style=entry visible=false x=4 y=2 w=160 h=24
+      label region.name.5 style=ink size=14 x=8 y=4 w=128 h=16
+      button region.cross.5 style=entry size=12 x=140 y=2 w=20 h=20 text="✕"
+    button region.tab.6 style=entry visible=false x=4 y=2 w=160 h=24
+      label region.name.6 style=ink size=14 x=8 y=4 w=128 h=16
+      button region.cross.6 style=entry size=12 x=140 y=2 w=20 h=20 text="✕"
+    button region.tab.7 style=entry visible=false x=4 y=2 w=160 h=24
+      label region.name.7 style=ink size=14 x=8 y=4 w=128 h=16
+      button region.cross.7 style=entry size=12 x=140 y=2 w=20 h=20 text="✕"
+    button region.more style=entry size=14 visible=false x=4 y=2 w=36 h=24
+    label region.more.hint visible=false
+    button region.view.0 style=entry size=14 visible=false x=600 y=2 w=80 h=24
+    button region.view.1 style=entry size=14 visible=false x=600 y=2 w=80 h=24
+    button region.view.2 style=entry size=14 visible=false x=600 y=2 w=80 h=24
+    button region.view.3 style=entry size=14 visible=false x=600 y=2 w=80 h=24
+    panel preview.head style=clear visible=false x=0 y=0 w=164 h=28
+      button preview.1 style=entry size=13 x=0 y=4 w=28 h=20
+      label preview.1.hint visible=false
+      button preview.2 style=entry size=13 x=30 y=4 w=28 h=20
+      label preview.2.hint visible=false
+      button preview.3 style=entry size=13 x=60 y=4 w=28 h=20
+      label preview.3.hint visible=false
+      button preview.4 style=entry size=13 x=90 y=4 w=28 h=20
+      label preview.4.hint visible=false
+      button preview.best style=entry size=13 x=120 y=4 w=40 h=20
+      label preview.best.hint visible=false
+    button region.split style=entry size=16 x=756 y=2 w=28 h=24 text="◫"
+    label region.split.hint visible=false
+  panel region.outline style=outline visible=false anchor=stretch x=0 y=0 w=0 h=0
+panel tip style=clear visible=false z=19 anchor=northwest x=0 y=0 w=280 h=24
+  label tip.label style=clear size=14 x=8 y=4 w=264 h=16 wrap=60

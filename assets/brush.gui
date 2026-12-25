@@ -1,0 +1,20 @@
+style=styles.gui
+
+panel brush.window style=clear x=0 y=0 w=224 h=156
+  button brush.round style=entry x=12 y=36 w=28 h=24
+    image brush.round.mark style=ink frame=mark.round:0,0 x=6 y=4 w=16 h=16
+  label brush.round.name style=ink size=14 x=46 y=40 w=58 h=16
+  button brush.square style=entry x=112 y=36 w=28 h=24
+    image brush.square.mark style=ink frame=mark.square:0,0 x=6 y=4 w=16 h=16
+  label brush.square.name style=ink size=14 x=146 y=40 w=66 h=16
+  row brush.patterns x=12 y=64 w=192 h=24 pad=4
+  label brush.level.name style=ink size=14 x=12 y=96 w=60 h=16
+  dial brush.level.bar style=slider size=14 x=72 y=96 w=92 h=16 graphic=bar steps=15 least=1 most=16
+  label brush.level.bar.hint visible=false
+  dial brush.level style=paper size=14 pad=4 x=172 y=92 w=32 h=24 least=1 most=16 steps=15 resting=8
+  label brush.level.hint visible=false
+  dial brush.both style=paper size=14 pad=4 x=12 y=121 w=22 h=22 graphic=true steps=1 least=0 most=1
+  label brush.both.name style=ink size=14 x=42 y=124 w=170 h=16
+  label brush.both.hint visible=false
+panel tip style=clear visible=false z=19 anchor=northwest x=0 y=0 w=280 h=24
+  label tip.label style=clear size=14 x=8 y=4 w=264 h=16 wrap=60

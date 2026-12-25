@@ -1,0 +1,18 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+#pragma once
+#include "tools/tools.hpp"
+#include "tools/tools.brush.hpp"
+#include "tools/tools.carry.hpp"
+#include "tools/tools.clip.hpp"
+#include "tools/tools.draft.hpp"
+#include "tools/tools.fill.hpp"
+#include "tools/tools.gradient.hpp"
+#include "tools/tools.move.hpp"
+#include "tools/tools.panel.hpp"
+#include "tools/tools.pattern.hpp"
+#include "tools/tools.pick.hpp"
+#include "tools/tools.recolour.hpp"
+#include "tools/tools.select.hpp"
+#include "tools/tools.shape.hpp"
+#include "tools/tools.wand.hpp"
+#include "tools/tools.worn.hpp"

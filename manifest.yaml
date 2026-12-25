@@ -1,0 +1,16 @@
+name: pixels
+entry: libpixels.so
+assets: assets
+splash: true
+size: 1280x800
+version: 5
+islands: 0.4.24
+release: 0.1.0
+gui:
+  tip: true
+  stroke: true
+  carry: true
+  window: true
+  seat: true
+  dialog: true
+summary: Pixel art editor

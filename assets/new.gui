@@ -1,0 +1,19 @@
+style=styles.gui
+
+panel new.window style=clear x=0 y=0 w=208 h=196
+  label new.width.name style=muted size=13 x=12 y=36 w=88 h=16
+  dial new.width style=paper size=14 pad=6 x=12 y=54 w=88 h=26 least=1 most=4096 resting=64
+  label new.height.name style=muted size=13 x=108 y=36 w=88 h=16
+  dial new.height style=paper size=14 pad=6 x=108 y=54 w=88 h=26 least=1 most=4096 resting=64
+  button new.16 style=place size=13 x=12 y=90 w=36 h=24
+  button new.32 style=place size=13 x=49 y=90 w=36 h=24
+  button new.64 style=place size=13 x=86 y=90 w=36 h=24
+  button new.128 style=place size=13 x=123 y=90 w=36 h=24
+  button new.256 style=place size=13 x=160 y=90 w=36 h=24
+  dial new.ground style=paper size=14 pad=4 x=12 y=124 w=22 h=22 graphic=true steps=1 least=0 most=1
+  label new.ground.name style=ink size=14 x=42 y=127 w=154 h=16
+  label new.ground.hint visible=false
+  button new.create style=call size=14 x=116 y=156 w=80 h=28
+  label new.create.hint visible=false
+panel tip style=clear visible=false z=19 anchor=northwest x=0 y=0 w=280 h=24
+  label tip.label style=clear size=14 x=8 y=4 w=264 h=16 wrap=60
