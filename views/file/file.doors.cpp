@@ -18,9 +18,9 @@ struct Door {
   Flag pictured = true;
 };
 constexpr Door DOORS[] = {
-  {"file.open", "Open", 20, 'O', false, FILE::open, false},
-  {"file.save", "Save", 110, 'S', false, [] { FILE::save(::front()); }},
-  {"file.save.as", "Save as", 120, 'S', true, [] { FILE::ask(::front()); }},
+  {"file.open", "Open", 20, 'O', false, FILING::open, false},
+  {"file.save", "Save", 110, 'S', false, [] { FILING::save(::front()); }},
+  {"file.save.as", "Save as", 120, 'S', true, [] { FILING::ask(::front()); }},
   {"file.export", "Export", 130, 'E', true,
    [] { RAISED::raise("export", {"pixels", "door.export"}); }},
   {"file.close", "Close", 310, 'W', false, [] { LEAVING::close(::front()); }},
@@ -37,7 +37,7 @@ template <Whole AT>
 auto offered() -> Flag {
   constexpr Door DOOR = ::DOORS[AT];
   return MENU::offer(
-           {.menu = FILE::NAME,
+           {.menu = FILING::NAME,
             .id = DOOR.id,
             .rank = DOOR.rank,
             .act = DOOR.pressed,

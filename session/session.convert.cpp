@@ -28,7 +28,7 @@ auto PIXELS::SESSION::CONVERT::named(const String &name, Flag fresh) -> String {
   Vector<String> names;
   if (!fresh) names.push_back(name);
   for (const Whole document : DOCUMENTS::GET::all())
-    names.push_back(FILE::GET::name(document));
+    names.push_back(FILING::GET::name(document));
   return NAMES::free(names, name);
 }
 

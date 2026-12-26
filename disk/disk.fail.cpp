@@ -18,10 +18,9 @@ void PIXELS::DISK::fail(Failure failure) { ::standing.store(failure); }
 
 auto PIXELS::DISK::failing() -> Failure { return ::standing.load(); }
 
-auto PIXELS::DISK::GET::now() -> Integer {
+auto PIXELS::DISK::GET::now() -> Wide {
   const auto since = std::chrono::system_clock::now().time_since_epoch();
-  return Integer(
-    std::chrono::duration_cast<std::chrono::seconds>(since).count());
+  return Wide(std::chrono::duration_cast<std::chrono::seconds>(since).count());
 }
 
 auto PIXELS::DISK::GET::clock() -> Float {

@@ -35,7 +35,7 @@ void stated(SHELL::Session &session) {
       SESSION::RECENT::GET::paths().size(), ::split(), upper, lower, w, h,
       document == 0 ? "none"
                     : PICTURE::layer(picture, picture.aimed).facts.name,
-      history.count, ::affirmed(SESSION::FILE::GET::unsaved(document))));
+      history.count, ::affirmed(SESSION::FILING::GET::unsaved(document))));
 }
 
 void valued(SHELL::Session &session) {

@@ -15,7 +15,7 @@ using namespace PIXELS::SESSION;
 Vector<Whole> coming, seen;
 
 auto filed(Whole document) -> Flag {
-  return !FILE::GET::path(document).empty();
+  return !FILING::GET::path(document).empty();
 }
 
 void opened(Whole document) {
@@ -31,12 +31,13 @@ void closed(Whole document) {
 void heard() {
   constexpr FOLDERS::Use USES[] = {
     FOLDERS::OPEN, FOLDERS::SAVE, FOLDERS::EXPORT};
-  for (const FILE::Landed &one : FILE::GET::landed()) {
-    const Flag gone = one.kind == FILE::OPENED && one.answer == FILE::ABSENT;
+  for (const FILING::Landed &one : FILING::GET::landed()) {
+    const Flag gone =
+      one.kind == FILING::OPENED && one.answer == FILING::ABSENT;
     if (gone) RECENT::drop(one.path);
-    if (one.answer != FILE::DONE) continue;
+    if (one.answer != FILING::DONE) continue;
     FOLDERS::set(USES[one.kind], one.path);
-    if (one.kind != FILE::EXPORTED) RECENT::visit(one.path);
+    if (one.kind != FILING::EXPORTED) RECENT::visit(one.path);
   }
 }
 

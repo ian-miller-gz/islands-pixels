@@ -19,16 +19,16 @@ constexpr Whole PLACED = 3, ACTED = 3, HOW = 4, CHORD = 5;
 
 void rows(SHELL::Session &) {
   using VIEWS::MENU::offer;
-  constexpr STRING::Hot FILE = "file";
+  constexpr STRING::Hot MENU = "file";
   offer(
-    {.menu = FILE,
+    {.menu = MENU,
      .id = "trial.back",
      .rank = 910,
      .act = VIEWS::STEPS::undo,
      .able = VIEWS::STEPS::GET::undoable,
      .key = "Undo"});
   offer(
-    {.menu = FILE,
+    {.menu = MENU,
      .id = "trial.kept",
      .rank = 1010,
      .act = [] { VIEWS::FACE::dress(!VIEWS::FACE::GET::dark()); },

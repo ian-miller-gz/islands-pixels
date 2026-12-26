@@ -4,7 +4,7 @@
 
 namespace PIXELS::VIEWS::FILES {
 
-void refused(const SESSION::FILE::Landed &landed);
+void refused(const SESSION::FILING::Landed &landed);
 
 auto named(const String &path) -> String;
 

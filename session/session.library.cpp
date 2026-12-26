@@ -56,7 +56,7 @@ auto PIXELS::SESSION::LIBRARY::free(const String &name) -> String {
 }
 
 auto PIXELS::SESSION::LIBRARY::found(const PALETTE::Palette &palette) -> Whole {
-  const PALETTE::Palette wanted = PALETTE::FILE::normal(palette);
+  const PALETTE::Palette wanted = PALETTE::FILING::normal(palette);
   const Vector<Offer> &offers = GET::offers();
   const auto at = std::ranges::find(offers, wanted, &Offer::palette);
   return at == offers.end() ? NONE : Whole(at - offers.begin());

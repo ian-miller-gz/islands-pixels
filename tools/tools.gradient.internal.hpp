@@ -15,7 +15,7 @@ using Exact = double;
 
 struct Pull {
   PICTURE::Cell way;
-  Integer square = 0, levels = 0;
+  Wide square = 0, levels = 0;
   Exact scale = 0.0;
 };
 
@@ -23,9 +23,9 @@ auto pulled(const Ramp &ramp) -> Pull;
 
 auto less(PICTURE::Cell one, PICTURE::Cell other) -> PICTURE::Cell;
 
-auto product(PICTURE::Cell one, PICTURE::Cell other) -> Integer;
+auto product(PICTURE::Cell one, PICTURE::Cell other) -> Wide;
 
-auto rooted(const Pull &pull, Integer distance) -> Integer;
+auto rooted(const Pull &pull, Wide distance) -> Wide;
 
 auto along(const Ramp &ramp, const Pull &pull, PICTURE::Cell from) -> Levels;
 

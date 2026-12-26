@@ -20,8 +20,8 @@ constexpr Whole FRESH = PICTURE::TILES;
 
 auto corner(BYTES::Body &body, PICTURE::Kind kind) -> PICTURE::Cell {
   if (kind != PICTURE::FRAMED) return {};
-  const Integer x = BYTES::integer(body, ::FAR);
-  return {x, BYTES::integer(body, ::FAR)};
+  const Integer x = Integer(BYTES::integer(body, ::FAR));
+  return {x, Integer(BYTES::integer(body, ::FAR))};
 }
 
 void added(Reading &reading, Edit edit, Whole number, Whole base) {

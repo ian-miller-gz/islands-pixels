@@ -17,9 +17,9 @@ void whole(Bytes &out, Whole value);
 
 auto whole(Body &body, Whole least, Whole most) -> Whole;
 
-void integer(Bytes &out, Integer value);
+void integer(Bytes &out, Wide value);
 
-auto integer(Body &body, Integer most) -> Integer;
+auto integer(Body &body, Wide most) -> Wide;
 
 void text(Bytes &out, const String &text);
 

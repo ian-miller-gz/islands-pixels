@@ -30,8 +30,7 @@ auto taken(Whole code) -> String {
 
 }  // namespace
 
-auto PIXELS::PALETTE::FILE::named(const String &palette) -> String {
-  const String wanted = NAMES::typed(palette);
+auto PIXELS::PALETTE::FILING::fitted(const String &wanted) -> String {
   String name;
   for (Whole at = 0; at < wanted.size();) {
     const String letter = ::taken(UNICODE::decode(wanted, at));
@@ -43,5 +42,9 @@ auto PIXELS::PALETTE::FILE::named(const String &palette) -> String {
   const Whole dot = std::min(name.find(::DOT), name.size());
   if (std::ranges::contains(::DEVICES, NAMES::folded(name.substr(0, dot))))
     name.insert(dot, 1, ::INSTEAD);
-  return name + ::ENDING;
+  return name;
+}
+
+auto PIXELS::PALETTE::FILING::named(const String &palette) -> String {
+  return fitted(NAMES::typed(palette)) + ::ENDING;
 }

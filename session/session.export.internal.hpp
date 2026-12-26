@@ -30,7 +30,7 @@ struct Making {
   Vector<PICTURE::Colour> colours;
   PIXELS::EXPORT::PNG::Work work;
   DISK::Beside beside;
-  FILE::Answer answer = FILE::DONE;
+  FILING::Answer answer = FILING::DONE;
 };
 using Held = std::shared_ptr<Making>;
 

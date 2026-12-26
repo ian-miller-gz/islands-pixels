@@ -21,7 +21,7 @@ struct State {
 struct Found {
   String file;
   Whole number = 0;
-  Integer began = 0;
+  Wide began = 0;
   JOURNAL::Cause cause = JOURNAL::OPEN;
 };
 

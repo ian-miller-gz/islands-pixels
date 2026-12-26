@@ -61,7 +61,7 @@ void PIXELS::VIEWS::SHELF::save() {
     EXPORT,
     {.mode = CHOOSER::SAVE,
      .folder = ::begun(),
-     .name = PIXELS::PALETTE::FILE::named(shown().name)},
+     .name = PIXELS::PALETTE::FILING::named(shown().name)},
     control(EXPORT));
 }
 

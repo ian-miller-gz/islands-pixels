@@ -34,7 +34,7 @@ auto PIXELS::SESSION::VALUES::offer(const Row &row) -> Flag {
 
 auto PIXELS::SESSION::VALUES::place() -> String {
   const String folder = PLACES::GET::state();
-  return folder.empty() ? folder : folder + "/" + FILE;
+  return folder.empty() ? folder : folder + "/" + LEAF;
 }
 
 void PIXELS::SESSION::VALUES::read() {

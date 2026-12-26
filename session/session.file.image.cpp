@@ -9,7 +9,7 @@
 
 namespace {
 using namespace PIXELS;
-using namespace PIXELS::SESSION::FILE;
+using namespace PIXELS::SESSION::FILING;
 using CONVERT::Raster;
 namespace HEAD = CONVERT::HEAD;
 
@@ -20,7 +20,7 @@ auto refused(const HEAD::Head &head) -> Answer {
 
 }  // namespace
 
-auto PIXELS::SESSION::FILE::decoded(const Vector<Byte> &bytes) -> Raster {
+auto PIXELS::SESSION::FILING::decoded(const Vector<Byte> &bytes) -> Raster {
   const GFX::IMAGES::Image image =
     GFX::IMAGES::decode(bytes.data(), bytes.size());
   Raster raster{image.width, image.height, {}};
@@ -32,7 +32,7 @@ auto PIXELS::SESSION::FILE::decoded(const Vector<Byte> &bytes) -> Raster {
   return raster;
 }
 
-auto PIXELS::SESSION::FILE::coloured(const Raster &raster, const String &name)
+auto PIXELS::SESSION::FILING::coloured(const Raster &raster, const String &name)
   -> PALETTE::Palette {
   Vector<PICTURE::Colour> colours;
   for (Whole y = 0; y < raster.h; ++y) {
@@ -50,7 +50,7 @@ auto PIXELS::SESSION::FILE::coloured(const Raster &raster, const String &name)
   return palette;
 }
 
-void PIXELS::SESSION::FILE::image(Opening &opening) {
+void PIXELS::SESSION::FILING::image(Opening &opening) {
   opening.image = true;
   Vector<Byte> bytes;
   const DISK::Answer read = DISK::read(opening.path, bytes, LARGEST);

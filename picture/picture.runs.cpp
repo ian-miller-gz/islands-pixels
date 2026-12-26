@@ -8,7 +8,6 @@
 namespace {
 using namespace PIXELS;
 using namespace PIXELS::PICTURE;
-using Wide = std::int64_t;
 using Rule = auto (*)(Whole x, Whole y, Size size) -> Flag;
 
 auto squared(Wide value) -> Wide { return value * value; }

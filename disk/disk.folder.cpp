@@ -1,10 +1,7 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 #include <algorithm>
-#include <cerrno>
 #include <filesystem>
 #include <system_error>
-
-#include <unistd.h>
 
 #include "disk.system.hpp"
 
@@ -14,17 +11,34 @@ using namespace PIXELS::DISK;
 using Path = std::filesystem::path;
 using Folder = std::filesystem::directory_iterator;
 
+struct Meaning {
+  std::errc error;
+  Answer answer;
+};
+constexpr Meaning MEANINGS[] = {
+  {std::errc::no_such_file_or_directory, ABSENT},
+  {std::errc::not_a_directory, ABSENT},
+  {std::errc::no_space_on_device, FULL},
+  {std::errc::file_too_large, FULL},
+  {std::errc::text_file_busy, HELD},
+  {std::errc::device_or_resource_busy, HELD},
+  {std::errc::permission_denied, UNWRITABLE},
+  {std::errc::operation_not_permitted, UNWRITABLE},
+  {std::errc::is_a_directory, UNWRITABLE},
+  {std::errc::read_only_file_system, UNWRITABLE}};
+
 auto told(const std::error_code &refusal) -> Answer {
   if (!refusal) return DONE;
-  errno = refusal.value();
-  return SYSTEM::answered(UNWRITABLE);
+  for (const Meaning &meaning : MEANINGS)
+    if (refusal == meaning.error) return meaning.answer;
+  return BROKEN;
 }
 
 }  // namespace
 
 auto PIXELS::DISK::followed(const String &path) -> String {
   std::error_code refusal;
-  if (!std::filesystem::is_symlink(path, refusal)) return path;
+  if (!std::filesystem::is_symlink(path, refusal)) return SYSTEM::spelled(path);
   const Path own = std::filesystem::weakly_canonical(path, refusal);
   return refusal ? path : own.string();
 }
@@ -37,7 +51,7 @@ auto PIXELS::DISK::writable(const String &folder) -> Flag {
     nearest = nearest.parent_path();
   }
   return std::filesystem::is_directory(nearest, refusal) &&
-         ::access(nearest.c_str(), W_OK | X_OK) == 0;
+         SYSTEM::allowed(nearest.string());
 }
 
 auto PIXELS::DISK::ready(const String &folder) -> Answer {
@@ -62,9 +76,7 @@ auto PIXELS::DISK::list(const String &folder, const String &ending)
 
 auto PIXELS::DISK::rename(const String &from, const String &to) -> Answer {
   if (failing() == WRITE) return UNWRITABLE;
-  std::error_code refusal;
-  std::filesystem::rename(from, to, refusal);
-  return ::told(refusal);
+  return SYSTEM::rename(from, to);
 }
 
 auto PIXELS::DISK::remove(const String &path) -> Answer {

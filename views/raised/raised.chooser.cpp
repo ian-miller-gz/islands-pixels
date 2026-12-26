@@ -1,6 +1,8 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 #include "raised.chooser.hpp"
 
+#include <filesystem>
+
 #include <island/gui/dialog.hpp>
 
 #include "raised.internal.hpp"
@@ -15,7 +17,6 @@ constexpr STRING::Hot PAGE = "chooser", SOURCE = "islands.dialog",
                       FRAME = "frame";
 constexpr Float WIDE = 460.0f, DEEP = 380.0f;
 constexpr NATIVE::Mode MODES[] = {NATIVE::OPEN, NATIVE::SAVE};
-constexpr Char BETWEEN = '/';
 
 STRING::Hot name = "";
 RAISED::Hung hung;
@@ -44,9 +45,7 @@ auto polled() -> Flag {
 }
 
 auto seeded(const CHOOSER::Ask &ask) -> String {
-  String path = ask.folder;
-  if (!path.empty() && path.back() != ::BETWEEN) path += ::BETWEEN;
-  return path + ask.name;
+  return (std::filesystem::path(ask.folder) / ask.name).string();
 }
 
 auto placed() -> GFX::Viewport {

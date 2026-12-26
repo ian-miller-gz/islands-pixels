@@ -9,7 +9,7 @@ using namespace PIXELS::SESSION;
 using SHELF::Entry;
 using SHELF::Kept;
 using SHELF::Told;
-namespace FORMS = PALETTE::FILE;
+namespace FORMS = PALETTE::FILING;
 
 auto laid(Kept &kept, const String &file, const PALETTE::Palette &palette)
   -> Told {

@@ -12,7 +12,7 @@ constexpr Char BETWEEN = ' ', IS = '=', BELOW = '-';
 constexpr STRING::Hot ENDS = "\r\n";
 
 template <typename Number>
-auto read(const String &text) -> std::optional<Number> {
+auto parsed(const String &text) -> std::optional<Number> {
   const Number one = STRING::number<Number>(text, Number{0});
   const Flag none = one != STRING::number<Number>(text, Number{1});
   return none ? std::nullopt : std::optional(one);
@@ -22,17 +22,17 @@ auto read(const String &text) -> std::optional<Number> {
 
 auto PIXELS::SESSION::VALUES::held(const String &text, Whole least, Whole most)
   -> std::optional<Whole> {
-  if (text.starts_with(::BELOW) && ::read<Float>(text)) return least;
+  if (text.starts_with(::BELOW) && ::parsed<Float>(text)) return least;
   const Flag digits =
     !text.empty() && std::string_view("0123456789").contains(text.front());
   if (!digits) return std::nullopt;
-  const auto number = ::read<Whole>(text);
+  const auto number = ::parsed<Whole>(text);
   return std::clamp(number.value_or(most), least, most);
 }
 
 auto PIXELS::SESSION::VALUES::held(const String &text, Float least, Float most)
   -> std::optional<Float> {
-  const auto number = ::read<Float>(text);
+  const auto number = ::parsed<Float>(text);
   if (!number || std::isnan(*number)) return std::nullopt;
   return std::clamp(*number, least, most);
 }

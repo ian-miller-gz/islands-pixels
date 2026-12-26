@@ -6,7 +6,7 @@ namespace {
 using namespace PIXELS;
 using namespace PIXELS::VIEWS;
 namespace DOCUMENTS = SESSION::DOCUMENTS;
-namespace KEPT = SESSION::FILE;
+namespace KEPT = SESSION::FILING;
 
 constexpr STRING::Hot OVER = "file.over", CHANGED = "file.changed";
 constexpr Whole REPLACE = 0, ELSEWHERE = 1, STAY = 2;
@@ -21,7 +21,7 @@ void raised(STRING::Hot whose, const Vector<String> &ids) {
     whose,
     {.text = PIXELS::TEXT::fill(whose, {FILES::named(::asked.path)}),
      .answers = answers},
-    FILE::DOOR);
+    FILING::DOOR);
 }
 
 void saved(const KEPT::Landed &landed) {
@@ -29,12 +29,12 @@ void saved(const KEPT::Landed &landed) {
   FILES::refused(landed);
   if (!DOCUMENTS::GET::stands(landed.document)) return;
   if (landed.answer == KEPT::STANDS)
-    return FILE::over(landed.document, landed.path);
+    return FILING::over(landed.document, landed.path);
   ::asked = landed;
   if (landed.answer == KEPT::CHANGED)
     return ::raised(
       ::CHANGED, {"file.replace", "file.save.as", "shelf.cancel"});
-  FILE::ask(landed.document, landed.path);
+  FILING::ask(landed.document, landed.path);
 }
 
 void answered() {
@@ -44,19 +44,19 @@ void answered() {
   if (!DOCUMENTS::GET::stands(document)) return;
   if (over == ::REPLACE || changed == ::REPLACE)
     KEPT::save(document, path, true);
-  if (over == ::ELSEWHERE) FILE::ask(document, path);
-  if (changed == ::ELSEWHERE) FILE::ask(document);
+  if (over == ::ELSEWHERE) FILING::ask(document, path);
+  if (changed == ::ELSEWHERE) FILING::ask(document);
   if (changed == ::STAY) LEAVING::stay();
 }
 
 }  // namespace
 
-void PIXELS::VIEWS::FILE::over(Whole document, const String &path) {
+void PIXELS::VIEWS::FILING::over(Whole document, const String &path) {
   ::asked = {.kind = KEPT::SAVED, .document = document, .path = path};
   ::raised(::OVER, {"file.replace", "shelf.cancel"});
 }
 
-void PIXELS::VIEWS::FILE::landed() {
+void PIXELS::VIEWS::FILING::landed() {
   ::answered();
   for (const KEPT::Landed &one : KEPT::GET::landed()) {
     if (one.kind == KEPT::OPENED) FILES::refused(one);

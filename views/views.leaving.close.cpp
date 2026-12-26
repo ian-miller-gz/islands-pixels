@@ -7,8 +7,8 @@ void PIXELS::VIEWS::LEAVING::stay() { standing() = {}; }
 
 void PIXELS::VIEWS::LEAVING::close(Whole document) {
   if (standing().quitting || !DOCUMENTS::GET::stands(document)) return;
-  const Flag saving = FILE::GET::saving(document);
-  if (!saving && !FILE::GET::unsaved(document))
+  const Flag saving = FILING::GET::saving(document);
+  if (!saving && !FILING::GET::unsaved(document))
     return shut(document, JOURNAL::SAVED);
   standing() = {.document = document, .saving = saving};
   if (!saving) ask(document, false);

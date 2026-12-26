@@ -6,7 +6,7 @@
 namespace {
 using namespace PIXELS;
 using namespace PIXELS::SESSION;
-namespace FORMS = PALETTE::FILE;
+namespace FORMS = PALETTE::FILING;
 using Path = std::filesystem::path;
 
 constexpr STRING::Hot HEX = ".hex", GPL = ".gpl";

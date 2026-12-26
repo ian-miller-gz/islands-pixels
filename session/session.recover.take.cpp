@@ -26,18 +26,18 @@ struct Taking {
 
 auto idle(Whole document) -> Flag {
   return DOCUMENTS::GET::document(document).history.count == 0 &&
-         !FILE::GET::unsaved(document) && !FILE::GET::saving(document);
+         !FILING::GET::unsaved(document) && !FILING::GET::saving(document);
 }
 
 auto stood(Taking &taking) -> Whole {
   auto &[entry, reading, loaded] = taking.loading;
   if (!loaded) return 0;
   JOURNAL::Read &read = *loaded;
-  const Whole holder = taking.path.empty() ? 0 : FILE::holder(taking.path);
+  const Whole holder = taking.path.empty() ? 0 : FILING::holder(taking.path);
   const Flag own = !taking.path.empty() && (holder == 0 || ::idle(holder));
   read.head.worked = read.head.worked || (!own && !entry.path.empty());
   const Whole number =
-    own && holder != 0 ? entry.number : FILE::lasting(entry.number);
+    own && holder != 0 ? entry.number : FILING::lasting(entry.number);
   const Whole document = GUARD::take(
     entry.file, std::move(read),
     {own ? entry.name : called(entry.name, {}), own ? taking.path : "",
@@ -50,7 +50,7 @@ auto stood(Taking &taking) -> Whole {
 
 void landed(Taking &taking, Answered &answered) {
   const Whole document = ::stood(taking);
-  FILE::end(FILE::OPENED);
+  FILING::end(FILING::OPENED);
   std::erase(standing().taken, taking.loading.entry.file);
   answered.whole = answered.whole && document != 0;
   if (answered.front == 0) answered.front = document;
@@ -82,7 +82,7 @@ void PIXELS::SESSION::RECOVER::take(const String &path, Then then) {
     std::erase_if(standing().entries, [&](const Entry &entry) {
       return entry.file == chosen[one].file;
     });
-    FILE::begin(FILE::OPENED);
+    FILING::begin(FILING::OPENED);
     WORK::SAVES::ask(
       {.turn = [taking] { return ::turned(*taking); },
        .land = [taking, answered] { ::landed(*taking, *answered); },

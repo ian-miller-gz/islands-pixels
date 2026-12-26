@@ -75,6 +75,6 @@ void PIXELS::VIEWS::LEAVING::ask(Whole document, Flag quitting) {
   const SPLIT::Cross cross = SPLIT::GET::cross(SPLIT::GET::focus(), document);
   const Flag door = quitting || cross.id.empty();
   ::asked(
-    SESSION::FILE::GET::name(document),
+    SESSION::FILING::GET::name(document),
     door ? ::DOOR : RAISED::Control{cross.page, cross.id.c_str()});
 }

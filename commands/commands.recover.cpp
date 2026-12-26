@@ -36,7 +36,7 @@ void stated(SHELL::Session &session) {
   const auto &[document, origin, picture, history] =
     DOCUMENTS::GET::document(front);
   const Vector<KEPT::Entry> &entries = KEPT::GET::entries();
-  const String mark = SESSION::FILE::GET::unsaved(front) ? "• " : "";
+  const String mark = SESSION::FILING::GET::unsaved(front) ? "• " : "";
   session.print(
     std::format(
       "recover window {} rows {} open {} front {} stands {} digest {:08x} "
@@ -44,7 +44,7 @@ void stated(SHELL::Session &session) {
       ::WINDOWS[RECOVER::GET::mode()],
       KEPT::GET::ready() ? std::to_string(entries.size()) : "unread",
       DOCUMENTS::GET::all().size(),
-      ::told(mark + SESSION::FILE::GET::name(front)),
+      ::told(mark + SESSION::FILING::GET::name(front)),
       HISTORY::standing(history), front == 0 ? 0 : PICTURE::digest(picture),
       ::told(FOOT::GET::note())));
   for (Whole at = 0; at < entries.size(); ++at) ::row(session, at, entries[at]);

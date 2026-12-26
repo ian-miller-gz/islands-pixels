@@ -9,7 +9,7 @@ using namespace PIXELS::SESSION;
 using SHELF::Entry;
 using SHELF::Kept;
 using SHELF::Told;
-namespace FORMS = PALETTE::FILE;
+namespace FORMS = PALETTE::FILING;
 namespace NAMES = PALETTE::NAMES;
 
 auto renamed(const Kept &kept, const Entry &entry, const String &name)

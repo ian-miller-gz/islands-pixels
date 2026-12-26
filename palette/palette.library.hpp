@@ -4,7 +4,7 @@
 
 namespace PIXELS::PALETTE::LIBRARY {
 
-constexpr STRING::Hot FILE = "palettes.txt";
+constexpr STRING::Hot LEAF = "palettes.txt";
 
 auto open(STRING::Hot assets) -> Status;
 

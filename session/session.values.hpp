@@ -4,7 +4,7 @@
 
 namespace PIXELS::SESSION::VALUES {
 
-constexpr STRING::Hot FILE = "settings.yaml";
+constexpr STRING::Hot LEAF = "settings.yaml";
 
 enum Whose { SETTING, USER, PICTURE };
 

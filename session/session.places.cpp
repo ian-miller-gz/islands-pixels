@@ -3,9 +3,12 @@
 
 #include <cstdlib>
 
+#include <common/platform/selection.hpp>
+
 namespace {
 
-constexpr STRING::Hot ENGINE = "/islands/", HOME = "HOME";
+constexpr STRING::Hot ENGINE = "/islands/";
+constexpr STRING::Hot HOME = SR_PLATFORM == SR_WINDOWS ? "USERPROFILE" : "HOME";
 
 auto under(const String &root) -> String {
   return root.empty() ? root : root + ENGINE + PIXELS::SESSION::PLACES::NAME;

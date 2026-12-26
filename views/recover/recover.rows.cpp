@@ -21,7 +21,7 @@ constexpr Float SIZE = 14.0f, WIDE = 156.0f;
 constexpr Float TOP = 32.0f, UNDER = 42.0f;
 constexpr Whole STAMP = 32;
 
-auto timed(Integer seconds) -> String {
+auto timed(Wide seconds) -> String {
   const std::time_t time = std::time_t(seconds);
   const std::tm *local = std::localtime(&time);
   std::array<Char, ::STAMP> text{};

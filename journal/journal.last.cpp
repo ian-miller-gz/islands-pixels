@@ -12,7 +12,7 @@ using namespace PIXELS::JOURNAL;
 struct Tail {
   Head head;
   Track track;
-  Integer time = 0;
+  Wide time = 0;
 };
 using Teller = Flag (*)(Tail &, BYTES::Body &);
 

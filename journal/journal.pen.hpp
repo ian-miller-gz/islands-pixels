@@ -12,13 +12,13 @@ namespace PIXELS::JOURNAL {
 constexpr Whole SLICE = 64;
 
 struct Step {
-  Integer time = 0;
+  Wide time = 0;
   Whole base = 0;
   HISTORY::Entry entry;
 };
 
 struct Walk {
-  Integer time = 0;
+  Wide time = 0;
   Whole standing = 0;
   PICTURE::Picture picture;
 };

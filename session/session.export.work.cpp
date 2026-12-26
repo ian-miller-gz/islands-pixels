@@ -23,10 +23,10 @@ auto foreign(const Making &making) -> Flag {
 
 auto begun(Making &making) -> Flag {
   making.begun = true;
-  if (::foreign(making)) return making.answer = FILE::STANDS, true;
-  making.beside = FILE::beside(making.own);
-  making.answer = FILE::answered(making.beside.answer);
-  return making.answer != FILE::DONE;
+  if (::foreign(making)) return making.answer = FILING::STANDS, true;
+  making.beside = FILING::beside(making.own);
+  making.answer = FILING::answered(making.beside.answer);
+  return making.answer != FILING::DONE;
 }
 
 auto shown(Making &making, Whole y) -> Vector<Colour> {
@@ -62,11 +62,11 @@ void counted(Making &making) {
 auto ended(Making &making) -> Flag {
   DISK::Answer answer = DISK::done(making.beside, true);
   if (answer == DISK::DONE) answer = DISK::stand(making.own, making.stand);
-  making.answer = FILE::answered(answer);
+  making.answer = FILING::answered(answer);
   return true;
 }
 
-auto left(Making &making, FILE::Answer answer) -> Flag {
+auto left(Making &making, FILING::Answer answer) -> Flag {
   DISK::drop(making.beside);
   making.answer = answer;
   return true;
@@ -75,7 +75,7 @@ auto left(Making &making, FILE::Answer answer) -> Flag {
 }  // namespace
 
 auto PIXELS::SESSION::EXPORT::turn(Making &making) -> Flag {
-  if (making.halted) return ::left(making, FILE::HALTED);
+  if (making.halted) return ::left(making, FILING::HALTED);
   if (!making.begun) return ::begun(making);
   if (!making.counted) return ::counted(making), false;
   const Whole rows = making.picture.size.h;
@@ -83,6 +83,6 @@ auto PIXELS::SESSION::EXPORT::turn(Making &making) -> Flag {
   if (making.row == rows) PNG::end(making.work);
   making.done = Float(making.row) / Float(rows);
   const DISK::Answer added = DISK::add(making.beside, PNG::ready(making.work));
-  if (added != DISK::DONE) return ::left(making, FILE::answered(added));
+  if (added != DISK::DONE) return ::left(making, FILING::answered(added));
   return making.row == rows && ::ended(making);
 }

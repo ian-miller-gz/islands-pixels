@@ -2,7 +2,7 @@
 #pragma once
 #include "palette.hpp"
 
-namespace PIXELS::PALETTE::FILE {
+namespace PIXELS::PALETTE::FILING {
 
 constexpr Whole LARGEST = 1 << 20;
 
@@ -23,6 +23,8 @@ auto written(const Palette &palette, Form form) -> String;
 
 auto normal(const Palette &palette) -> Palette;
 
+auto fitted(const String &wanted) -> String;
+
 auto named(const String &palette) -> String;
 
-}  // namespace PIXELS::PALETTE::FILE
+}  // namespace PIXELS::PALETTE::FILING

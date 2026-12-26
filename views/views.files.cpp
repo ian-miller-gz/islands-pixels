@@ -23,15 +23,15 @@ constexpr STRING::Hot WHYS[] = {
   "note.newer",
   "note.over",
   ""};
-static_assert(std::size(WHYS) == FILE::HALTED + 1);
+static_assert(std::size(WHYS) == FILING::HALTED + 1);
 
 constexpr STRING::Hot NOWHERE = "note.folder";
 
 }  // namespace
 
-void PIXELS::VIEWS::FILES::refused(const FILE::Landed &landed) {
+void PIXELS::VIEWS::FILES::refused(const FILING::Landed &landed) {
   const Flag folder =
-    landed.answer == FILE::ABSENT && landed.kind != FILE::OPENED;
+    landed.answer == FILING::ABSENT && landed.kind != FILING::OPENED;
   const STRING::Hot why = folder ? ::NOWHERE : ::WHYS[landed.answer];
   if (*why != '\0') FOOT::note(FOOT::TOLD, why);
 }

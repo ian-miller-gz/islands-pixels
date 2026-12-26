@@ -7,7 +7,7 @@ using namespace PIXELS;
 using namespace PIXELS::VIEWS;
 namespace DOCUMENTS = SESSION::DOCUMENTS;
 
-auto open(const PICTURE::Picture &picture) -> Flag {
+auto drawable(const PICTURE::Picture &picture) -> Flag {
   return PICTURE::barred(picture, picture.aimed).layer == NONE;
 }
 
@@ -20,10 +20,10 @@ auto PIXELS::VIEWS::CLIP::GET::copies(Whole document) -> Flag {
 auto PIXELS::VIEWS::CLIP::GET::clears(Whole document) -> Flag {
   if (!copies(document)) return false;
   const PICTURE::Picture &picture = DOCUMENTS::GET::picture(document);
-  return picture.piece || (picture.selection && ::open(picture));
+  return picture.piece || (picture.selection && ::drawable(picture));
 }
 
 auto PIXELS::VIEWS::CLIP::GET::pastes(Whole document) -> Flag {
   return copies(document) && SESSION::CLIPBOARD::GET::held() &&
-         ::open(DOCUMENTS::GET::picture(document));
+         ::drawable(DOCUMENTS::GET::picture(document));
 }

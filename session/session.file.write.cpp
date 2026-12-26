@@ -3,7 +3,7 @@
 
 namespace {
 using namespace PIXELS;
-using namespace PIXELS::SESSION::FILE;
+using namespace PIXELS::SESSION::FILING;
 
 auto barred(const Saving &saving) -> Answer {
   DISK::Stand found;
@@ -27,7 +27,7 @@ auto begun(Saving &saving) -> Flag {
 
 }  // namespace
 
-auto PIXELS::SESSION::FILE::turn(Saving &saving) -> Flag {
+auto PIXELS::SESSION::FILING::turn(Saving &saving) -> Flag {
   if (!saving.begun) return ::begun(saving);
   JOURNAL::Bytes bytes;
   const Flag last = JOURNAL::turn(saving.pen, bytes);

@@ -84,7 +84,7 @@ auto PIXELS::PALETTE::LIBRARY::load(const Vector<Byte> &bytes) -> Status {
 
 auto PIXELS::PALETTE::LIBRARY::open(STRING::Hot assets) -> Status {
   Vector<Byte> bytes;
-  if (const Status refused = IO::read(String(assets) + FILE, bytes))
+  if (const Status refused = IO::read(String(assets) + LEAF, bytes))
     return refused;
   return load(bytes);
 }

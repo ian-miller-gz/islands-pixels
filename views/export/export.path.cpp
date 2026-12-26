@@ -7,7 +7,7 @@ namespace {
 using namespace PIXELS;
 using namespace PIXELS::VIEWS;
 using Path = std::filesystem::path;
-namespace KEPT = SESSION::FILE;
+namespace KEPT = SESSION::FILING;
 
 constexpr STRING::Hot FOLDER = "export.folder", CELL = "export.name";
 

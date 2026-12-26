@@ -9,7 +9,7 @@ namespace {
 using namespace PIXELS;
 using namespace PIXELS::VIEWS;
 namespace DOCUMENTS = SESSION::DOCUMENTS;
-namespace KEPT = SESSION::FILE;
+namespace KEPT = SESSION::FILING;
 
 constexpr STRING::Hot NONE = "none";
 constexpr STRING::Hot WORKING[] = {"opening", "saving", "exporting"};

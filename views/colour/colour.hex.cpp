@@ -22,14 +22,14 @@ void taken(GUI::Handle page) {
     COLOUR::give(colour);
 }
 
-auto open(GUI::Handle page) -> Flag {
+auto edited(GUI::Handle page) -> Flag {
   return GUI::GET::seated(page) && GUI::GET::editing(page) == ::FIELD;
 }
 
 void shown(GUI::Handle page) {
   const Colour colour = COLOUR::GET::trial();
   const Flag clear = colour.alpha != PIXELS::PALETTE::WHOLE;
-  if (!::open(page))
+  if (!::edited(page))
     GUI::set(page, ::FIELD, GUI::Text{"#" + HEX::written(colour, clear)});
   GUI::set(
     page, "colour.old.ink", CELLS::coloured(COLOUR::GET::first().colour));

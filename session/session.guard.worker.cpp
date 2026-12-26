@@ -13,7 +13,7 @@ auto placed(const Writing &writing) -> String {
 }
 
 auto started(const Writing &writing) -> Integer {
-  Integer began = DISK::GET::now();
+  Wide began = DISK::GET::now();
   for (const Found &found : list())
     if (found.number == writing.head.number)
       began = std::max(began, found.began + 1);

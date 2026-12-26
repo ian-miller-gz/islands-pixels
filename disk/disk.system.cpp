@@ -1,11 +1,14 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
+#include <common/platform/selection.hpp>
+
+#include "disk.system.hpp"
+
+#if SR_PLATFORM != SR_WINDOWS
 #include <cerrno>
 
 #include <fcntl.h>
 #include <sys/stat.h>
 #include <unistd.h>
-
-#include "disk.system.hpp"
 
 namespace {
 using namespace PIXELS;
@@ -28,8 +31,7 @@ constexpr Meaning MEANINGS[] = {
 constexpr int DENIED[] = {EACCES, EPERM, EISDIR};
 
 auto shown(const struct stat &found) -> Stand {
-  return {
-    Whole(found.st_size), Integer(found.st_mtime), S_ISDIR(found.st_mode)};
+  return {Whole(found.st_size), Wide(found.st_mtime), S_ISDIR(found.st_mode)};
 }
 
 }  // namespace
@@ -83,3 +85,4 @@ void PIXELS::DISK::SYSTEM::close(Handle &handle) {
   if (handle != SHUT) ::close(handle);
   handle = SHUT;
 }
+#endif

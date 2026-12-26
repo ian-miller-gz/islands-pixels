@@ -11,7 +11,7 @@
 namespace {
 using namespace PIXELS;
 using namespace PIXELS::SESSION;
-using namespace PIXELS::SESSION::FILE;
+using namespace PIXELS::SESSION::FILING;
 
 void begin(const Asked &asked);
 
@@ -33,17 +33,17 @@ void landed(const Saving &saving) {
 
 void begin(const Asked &asked) {
   const auto saving = created(asked);
-  FILE::begin(SAVED);
+  FILING::begin(SAVED);
   standing().saving.push_back(asked.document);
   WORK::SAVES::ask(
-    {.turn = [saving] { return FILE::turn(*saving); },
+    {.turn = [saving] { return FILING::turn(*saving); },
      .land = [saving] { ::landed(*saving); },
      .drop = nullptr});
 }
 
 }  // namespace
 
-auto PIXELS::SESSION::FILE::created(const Asked &asked)
+auto PIXELS::SESSION::FILING::created(const Asked &asked)
   -> std::shared_ptr<Saving> {
   const auto &[number, origin, picture, history] =
     DOCUMENTS::GET::document(asked.document);
@@ -69,7 +69,7 @@ auto PIXELS::SESSION::FILE::created(const Asked &asked)
   return saving;
 }
 
-void PIXELS::SESSION::FILE::save(
+void PIXELS::SESSION::FILING::save(
   Whole document, const String &path, Flag replace) {
   if (!DOCUMENTS::GET::stands(document)) return;
   const Asked asked{document, ended(path, ENDING), replace};

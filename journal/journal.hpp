@@ -19,8 +19,8 @@ struct Head {
   String name, path;
   PICTURE::Size size;
   Whole bytes = 0;
-  Integer time = 0;
-  Integer began = 0;
+  Wide time = 0;
+  Wide began = 0;
   Whole standing = 0;
   Flag worked = false;
 };
@@ -32,7 +32,7 @@ auto head(const Bytes &bytes, Head &head) -> Health;
 struct Last {
   Whole edits = 0;
   Whole standing = 0;
-  Integer time = 0;
+  Wide time = 0;
   Health health = WHOLE;
 };
 

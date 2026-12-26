@@ -18,7 +18,7 @@ struct Entry {
   Whole borne = 0;
   Whole edits = 0;
   Whole bytes = 0;
-  Integer time = 0;
+  Wide time = 0;
   JOURNAL::Cause cause = JOURNAL::OPEN;
   JOURNAL::Health health = JOURNAL::WHOLE;
   Flag owed = false;
@@ -40,7 +40,7 @@ auto open(Whole entry, Then then) -> Flag;
 
 auto waits(const Entry &entry) -> Flag;
 
-auto gone(const Vector<Entry> &entries, Integer now) -> Vector<Whole>;
+auto gone(const Vector<Entry> &entries, Wide now) -> Vector<Whole>;
 
 auto named(const Vector<Entry> &entries) -> Vector<String>;
 

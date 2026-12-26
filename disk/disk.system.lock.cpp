@@ -1,10 +1,14 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
+#include <common/platform/selection.hpp>
+
+#include "disk.system.hpp"
+
+#if SR_PLATFORM != SR_WINDOWS
+#include <cstdio>
 #include <filesystem>
 
 #include <sys/file.h>
 #include <unistd.h>
-
-#include "disk.system.hpp"
 
 namespace {
 using namespace PIXELS::DISK;
@@ -36,3 +40,17 @@ void PIXELS::DISK::SYSTEM::settle(const String &path) {
     static_cast<void>(::fsync(handle));
   close(handle);
 }
+
+auto PIXELS::DISK::SYSTEM::rename(const String &from, const String &to)
+  -> Answer {
+  return ::told(std::rename(from.c_str(), to.c_str()));
+}
+
+auto PIXELS::DISK::SYSTEM::spelled(const String &path) -> String {
+  return path;
+}
+
+auto PIXELS::DISK::SYSTEM::allowed(const String &folder) -> Flag {
+  return ::access(folder.c_str(), W_OK | X_OK) == 0;
+}
+#endif

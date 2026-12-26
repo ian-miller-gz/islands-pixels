@@ -9,7 +9,7 @@
 namespace {
 using namespace PIXELS;
 namespace DOCUMENTS = PIXELS::SESSION::DOCUMENTS;
-namespace FILE = PIXELS::SESSION::FILE;
+namespace FILING = PIXELS::SESSION::FILING;
 using namespace PIXELS::SESSION::CONVERT;
 namespace HEAD = PIXELS::CONVERT::HEAD;
 
@@ -30,7 +30,8 @@ auto made(PIXELS::CONVERT::Raster raster, Whole turn)
 }
 
 void begun(Fetch &fetch) {
-  const DISK::Answer read = DISK::read(fetch.path, fetch.bytes, FILE::LARGEST);
+  const DISK::Answer read =
+    DISK::read(fetch.path, fetch.bytes, FILING::LARGEST);
   if (read == DISK::DONE) fetch.head = HEAD::read(fetch.bytes);
   const Flag large = fetch.head.w * fetch.head.h > ::MOST;
   if (read == DISK::LARGE || large)
@@ -40,7 +41,7 @@ void begun(Fetch &fetch) {
 }
 
 void decoded(Fetch &fetch) {
-  PIXELS::CONVERT::Raster raster = FILE::decoded(fetch.bytes);
+  PIXELS::CONVERT::Raster raster = FILING::decoded(fetch.bytes);
   fetch.bytes = {};
   if (raster.pixels.empty()) return void(fetch.reading = UNREADABLE);
   fetch.image.source = ::made(std::move(raster), fetch.head.turn);
@@ -53,7 +54,7 @@ auto turned(Fetch &fetch) -> Flag {
     ::decoded(fetch);
   } else {
     fetch.image.palette =
-      FILE::coloured(fetch.image.source->full, fetch.image.name);
+      FILING::coloured(fetch.image.source->full, fetch.image.name);
     fetch.reading = READY;
   }
   return fetch.reading != READING;

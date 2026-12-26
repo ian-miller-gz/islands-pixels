@@ -3,7 +3,7 @@
 #include "../../session.hpp"
 #include "../../views.hpp"
 
-namespace PIXELS::VIEWS::FILE {
+namespace PIXELS::VIEWS::FILING {
 
 constexpr STRING::Hot NAME = "file";
 constexpr RAISED::Control DOOR = {"pixels", "door.file"};
@@ -24,4 +24,4 @@ void landed();
 
 void working();
 
-}  // namespace PIXELS::VIEWS::FILE
+}  // namespace PIXELS::VIEWS::FILING

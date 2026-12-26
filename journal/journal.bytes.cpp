@@ -46,14 +46,14 @@ auto PIXELS::JOURNAL::BYTES::whole(Body &body, Whole least, Whole most)
   return 0;
 }
 
-void PIXELS::JOURNAL::BYTES::integer(Bytes &out, Integer value) {
+void PIXELS::JOURNAL::BYTES::integer(Bytes &out, Wide value) {
   const Whole size = value < 0 ? ~Whole(value) : Whole(value);
   whole(out, size << 1 | Whole(value < 0));
 }
 
-auto PIXELS::JOURNAL::BYTES::integer(Body &body, Integer most) -> Integer {
+auto PIXELS::JOURNAL::BYTES::integer(Body &body, Wide most) -> Wide {
   const Whole folded = whole(body, 0, Whole(most) << 1 | 1);
-  const Integer size = Integer(folded >> 1);
+  const Wide size = Wide(folded >> 1);
   return (folded & 1) != 0 ? -size - 1 : size;
 }
 

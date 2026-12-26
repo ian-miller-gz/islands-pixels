@@ -5,7 +5,7 @@
 namespace {
 using namespace PIXELS;
 using namespace PIXELS::VIEWS;
-namespace KEPT = SESSION::FILE;
+namespace KEPT = SESSION::FILING;
 
 auto titled(Whole document) -> String {
   const String name = KEPT::GET::name(document);
@@ -23,7 +23,7 @@ void called() {
 const Flag filed = [] {
   REGIONS::named(::titled);
   REGIONS::crossed(LEAVING::close);
-  LEAVING::hold(FILE::save);
+  LEAVING::hold(FILING::save);
   return VIEWS::offer(
     Turn{.name = "file.tab", .stage = HEAD, .turn = ::called});
 }();

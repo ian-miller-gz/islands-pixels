@@ -23,7 +23,7 @@ auto first(const Guarded &one, const DOCUMENTS::Told &told) -> Held {
 auto acted(const DOCUMENTS::Told &told) -> Act {
   const auto &[document, origin, picture, history] =
     DOCUMENTS::GET::document(told.document);
-  const Integer now = DISK::GET::now();
+  const Wide now = DISK::GET::now();
   if (told.way == DOCUMENTS::DONE)
     return JOURNAL::Step{now, history.base, history.entries.back()};
   return JOURNAL::Walk{now, HISTORY::standing(history), picture};

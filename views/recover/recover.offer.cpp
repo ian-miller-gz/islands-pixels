@@ -6,7 +6,7 @@
 namespace {
 using namespace PIXELS;
 using namespace PIXELS::VIEWS;
-namespace FILE = SESSION::FILE;
+namespace FILING = SESSION::FILING;
 namespace KEPT = SESSION::RECOVER;
 
 Flag started = false;
@@ -20,8 +20,8 @@ auto idle() -> Flag {
 }
 
 void landed() {
-  for (const FILE::Landed &one : FILE::GET::landed())
-    if (one.kind == FILE::OPENED && one.answer == FILE::DONE) {
+  for (const FILING::Landed &one : FILING::GET::landed())
+    if (one.kind == FILING::OPENED && one.answer == FILING::DONE) {
       const Flag waits = !KEPT::GET::offered(one.path).empty();
       if (waits) ::opened = one.path;
     }

@@ -72,6 +72,6 @@ auto ended(Ending &ending) -> Flag;
 
 auto asked() -> Flag;
 
-auto named(Whole number, Integer began, JOURNAL::Cause cause) -> String;
+auto named(Whole number, Wide began, JOURNAL::Cause cause) -> String;
 
 }  // namespace PIXELS::SESSION::GUARD

@@ -11,7 +11,7 @@ struct Pull {
 };
 Pull pull;
 
-String open;
+String standing;
 String done;
 Flag forsaken = false;
 
@@ -42,16 +42,16 @@ auto PIXELS::VIEWS::COLOUR::typed(GUI::Handle page, STRING::Hot id) -> Flag {
     ::done = id;
     return true;
   }
-  return ::open == id && !::forsaken && ::shut(page, id);
+  return ::standing == id && !::forsaken && ::shut(page, id);
 }
 
 void PIXELS::VIEWS::COLOUR::note(GUI::Handle page) {
   const String id = String(GUI::GET::editing(page));
   const Flag stands = GUI::GET::seated(page) && !id.empty() && id != ::done;
-  if (stands && id != ::open)
+  if (stands && id != ::standing)
     GUI::set(
       page, id.c_str(), GUI::Caret{GUI::GET::text(page, id.c_str()).size(), 0});
-  ::open = stands ? id : String();
+  ::standing = stands ? id : String();
   ::forsaken = false;
   ::done.clear();
   if (!GUI::GET::held(page)) ::pull.stands = false;

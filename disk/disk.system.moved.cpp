@@ -1,10 +1,13 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
+#include <common/platform/selection.hpp>
+
+#include "disk.system.hpp"
+
+#if SR_PLATFORM != SR_WINDOWS
 #include <algorithm>
 #include <cerrno>
 
 #include <unistd.h>
-
-#include "disk.system.hpp"
 
 namespace {
 using namespace PIXELS;
@@ -50,3 +53,4 @@ auto PIXELS::DISK::SYSTEM::write(Handle handle, const Byte *bytes, Whole count)
   const Answer half = ::written(handle, bytes, count / ::HALF);
   return half == DONE ? FULL : half;
 }
+#endif

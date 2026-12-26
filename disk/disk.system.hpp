@@ -22,9 +22,15 @@ auto cut(Handle handle, Whole size) -> Answer;
 
 auto stand(Handle handle, Stand &stand) -> Answer;
 
+auto rename(const String &from, const String &to) -> Answer;
+
 void settle(const String &path);
 
 auto same(Handle handle, const String &path) -> Flag;
+
+auto spelled(const String &path) -> String;
+
+auto allowed(const String &folder) -> Flag;
 
 void permit(Handle handle, const String &path);
 

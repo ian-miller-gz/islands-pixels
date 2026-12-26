@@ -5,7 +5,7 @@
 
 namespace {
 using namespace PIXELS;
-using namespace PIXELS::SESSION::FILE;
+using namespace PIXELS::SESSION::FILING;
 
 constexpr Whole SIGNED = 64;
 constexpr Whole RECORDS = 64;
@@ -27,7 +27,7 @@ auto begun(Opening &opening) -> Flag {
 
 }  // namespace
 
-auto PIXELS::SESSION::FILE::turn(Opening &opening) -> Flag {
+auto PIXELS::SESSION::FILING::turn(Opening &opening) -> Flag {
   if (!opening.reading) return ::begun(opening);
   if (!JOURNAL::turn(*opening.reading, ::RECORDS)) return false;
   JOURNAL::Read read = JOURNAL::done(*opening.reading);

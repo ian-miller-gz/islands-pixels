@@ -10,7 +10,7 @@ using namespace PIXELS;
 using namespace PIXELS::SESSION;
 using SHELF::Entry;
 using SHELF::Kept;
-namespace FORMS = PALETTE::FILE;
+namespace FORMS = PALETTE::FILING;
 
 constexpr STRING::Hot ENDING = ".gpl", GAP = " ", BETWEEN = "/";
 

@@ -74,8 +74,8 @@ auto PIXELS::JOURNAL::PARTS::piece(Taking &taking)
   if (BYTES::whole(body, 0, 1) == 0) return nullptr;
   Piece piece;
   piece.layer = BYTES::whole(body, 0, LIMIT::NUMBER);
-  piece.x = BYTES::integer(body, LIMIT::FAR);
-  piece.y = BYTES::integer(body, LIMIT::FAR);
+  piece.x = Integer(BYTES::integer(body, LIMIT::FAR));
+  piece.y = Integer(BYTES::integer(body, LIMIT::FAR));
   const Whole marks = BYTES::whole(body, 0, FLIPPED | COVER | CHOSEN | MOVED);
   piece.flipped = ::marked(marks, FLIPPED);
   piece.cover = ::marked(marks, COVER);

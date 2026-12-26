@@ -33,16 +33,16 @@ struct Act {
   auto (*able)(Whole document) -> Flag = nullptr;
 };
 
-auto open(Whole document) -> Flag { return document != 0; }
+auto standing(Whole document) -> Flag { return document != 0; }
 
 auto selected(Whole document) -> Flag {
   return DOCUMENTS::GET::picture(document).selection != nullptr;
 }
 
 const Act ACTS[] = {
-  {"select.all", SELECTION::all, ::open},
+  {"select.all", SELECTION::all, ::standing},
   {"select.none", SELECTION::none, ::selected},
-  {"select.invert", SELECTION::rest, ::open},
+  {"select.invert", SELECTION::rest, ::standing},
   {"select.reselect", SELECTION::last,
    [](Whole document) { return SELECTION::GET::last(document) != nullptr; }}};
 
