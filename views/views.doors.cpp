@@ -19,9 +19,9 @@ struct Door {
   void (*act)(STRING::Hot name, const Control &at) = nullptr;
 };
 constexpr Door DOORS[] = {
-  {"door.file", "", MENU::raise},
-  {"door.picture", "", MENU::raise},
-  {"door.export", "", RAISED::raise},
+  {"door.file", "file", MENU::raise},
+  {"door.picture", "picture", MENU::raise},
+  {"door.export", "export", RAISED::raise},
   {SETTINGS::DOOR.id, SETTINGS::NAME, RAISED::raise}};
 
 auto same(const Control &one, const Control &other) -> Flag {
