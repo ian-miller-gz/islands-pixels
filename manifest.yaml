@@ -1,11 +1,11 @@
-name: pixels
+name: Pixelarious
 entry: libpixels.so
 assets: assets
 splash: true
 size: 1280x800
 version: 5
 islands: 0.4.24
-release: 0.1.2
+release: 0.1.3
 gui:
   tip: true
   stroke: true

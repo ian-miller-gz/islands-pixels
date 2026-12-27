@@ -56,6 +56,8 @@ auto share(Desk &desk, Whole parts, const Part &part) -> Flag;
 
 void settle(Desk &desk);
 
+void hold(Flag held);
+
 void close(Desk &desk);
 
 namespace GET {

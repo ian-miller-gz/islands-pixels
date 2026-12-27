@@ -9,6 +9,8 @@ using namespace PIXELS;
 
 constexpr std::chrono::milliseconds SLICE{4};
 
+Flag held = false;
+
 auto sliced(WORK::Desk &desk) -> Flag {
   const auto until = std::chrono::steady_clock::now() + ::SLICE;
   while (!desk.halted.load())
@@ -52,7 +54,8 @@ auto PIXELS::WORK::halt(Desk &desk) -> Flag {
 }
 
 void PIXELS::WORK::turn(Desk &desk) {
-  if (desk.standing && (desk.threaded ? taken(desk) : ::sliced(desk)))
+  const Flag kept = ::held && !desk.halted.load();
+  if (desk.standing && !kept && (desk.threaded ? taken(desk) : ::sliced(desk)))
     ::ended(desk);
   for (const Job &job : std::exchange(desk.dropped, {})) ::called(job.drop);
   if (desk.standing || desk.waiting.empty()) return;
@@ -63,9 +66,13 @@ void PIXELS::WORK::turn(Desk &desk) {
 }
 
 void PIXELS::WORK::settle(Desk &desk) {
+  const Flag kept = std::exchange(::held, false);
   if (desk.standing && desk.threaded) wait(desk);
   turn(desk);
+  ::held = kept;
 }
+
+void PIXELS::WORK::hold(Flag held) { ::held = held; }
 
 void PIXELS::WORK::close(Desk &desk) {
   static_cast<void>(halt(desk));
