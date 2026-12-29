@@ -15,7 +15,8 @@ auto PIXELS::KEYS::folded(const Chord &chord) -> Chord {
   if (fold.action != INPUT::KEYS::TEXT) return fold;
   if (fold.code >= ::FIRST_SMALL && fold.code <= ::LAST_SMALL)
     fold.code -= ::RISE;
-  if (!fold.control && fold.code > ::BLANK && fold.code <= ::LAST)
+  const Flag sign = fold.code > ::BLANK && fold.code <= ::LAST;
+  if (!fold.control && (sign || fold.code == INPUT::KEYS::TAB))
     fold.shift = false;
   return fold;
 }

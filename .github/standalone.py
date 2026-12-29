@@ -14,7 +14,6 @@ PACKAGES = 'https://github.com/ian-miller-gz/islands-packages/releases/download'
 SOURCE = 'https://github.com/ian-miller-gz/{}/tree/{}'
 OLDEST = '0.4.29'
 LAUNCHER = 'cartridges/.core/launcher'
-HOLDER = 'Ian Miller, Intermodal Software LLC'
 SOURCES = {'.c', '.h', '.cpp', '.hpp', '.sh', '.cmd', '.hlsl', '.glsl', '.comp', '.frag', '.vert', '.py'}
 RUN = {'scheme.sh', 'scheme.cmd'}
 SYSTEMS = {
@@ -49,6 +48,14 @@ def fetched(name, version, kept):
     refuse(f'{name} is not what was published')
   file.write_bytes(data[name])
   return file
+
+
+def compared(archive, version, sums):
+  wanted = row(sums.read_text(), re.escape(f'islands-packages/{version}/{archive.name}'))
+  if not re.fullmatch('[0-9a-f]{64}', wanted):
+    refuse(f'{sums.name} states no sum for {archive.name}: write it anew')
+  if hashlib.sha256(archive.read_bytes()).hexdigest() != wanted:
+    refuse(f'{archive.name} is not the engine this release was made for: its sum differs from {sums.name}')
 
 
 def unpacked(archive, seat):
@@ -86,6 +93,7 @@ def main():
   ask.add_argument('--engines', type=pathlib.Path)
   ask.add_argument('--out', type=pathlib.Path, default=pathlib.Path('dist'))
   ask.add_argument('--edition', default='')
+  ask.add_argument('--sums', type=pathlib.Path)
   said = ask.parse_args()
   system = SYSTEMS[said.system]
   if len(said.package) > 1 and not said.edition:
@@ -114,6 +122,9 @@ def main():
     version = re.search(r'\d+\.\d+\.\d+', engine.name).group(0)
     if number(version) < number(OLDEST):
       refuse(f'engine {version} reads no configs/start.yaml; {OLDEST} does')
+    sums = said.sums or pathlib.Path(__file__).with_name('engine.sums')
+    if said.sums or sums.exists():
+      compared(engine, version, sums)
     laid = unpacked(engine, work / 'engine')
     laid = next(path.parent for path in laid.rglob('LICENSE') if (path.parent / 'build').is_dir())
 
@@ -129,12 +140,16 @@ def main():
       beside += [host, reef]
     for each in beside:
       shutil.copy2(laid / 'build' / each, home / each)
+      if each.endswith('.exe'):
+        windowed(home / each)
     shutil.copytree(laid / 'assets', home / 'assets')
     for each in ('LICENSE', 'NOTICES.md'):
       shutil.copy2(laid / each, home / each)
     if said.edition:
       shutil.copytree(laid / LAUNCHER, home / LAUNCHER)
       trimmed(home / LAUNCHER, system['other'])
+      own = home / LAUNCHER / 'manifest.yaml'
+      own.write_text(re.sub(r'(?m)^name: .*', lambda _: f'name: {name}', own.read_text(), count=1))
       (home / 'configs' / 'edition.yaml').write_text(f'name: {name}\n')
     else:
       (home / 'configs' / 'start.yaml').write_text(f'cartridge: cartridges/{programs[0][0]}\n')
@@ -148,7 +163,10 @@ def main():
     if said.edition:
       carried = (laid / LAUNCHER / 'manifest.yaml').read_text()
       origins.append(('Islands Launcher', 'islands-launcher', row(carried, 'release')))
-    lines = [name, f'Copyright 2025-2026 {HOLDER}', '',
+    held = re.search(r'© (\d+) (.+?) \(`LICENSE`\)', (laid / 'NOTICES.md').read_text())
+    if not held:
+      refuse('NOTICES.md names no holder')
+    lines = [name, f'Copyright {held.group(1)}-2026 {held.group(2)}', '',
              'Free software under the GNU Affero General Public License, version 3 or',
              'later. LICENSE holds its text, and NOTICES.md names the libraries inside.',
              'The source of what is in this folder:', '']
